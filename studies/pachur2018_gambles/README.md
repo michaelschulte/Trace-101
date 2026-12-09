@@ -4,7 +4,7 @@ Trace-101 conversion of: Pachur, T., Schulte-Mecklenbeck, M., Murphy, R. O., & H
 
 ## Record
 
-- **Zenodo DOI**: TODO: reserve on Zenodo
+- **Zenodo DOI**: 10.5281/zenodo.25016805
 - **Community**: [Trace-101](https://zenodo.org/communities/trace-101)
 - **Converted by**: Michael Schulte-Mecklenbeck, University of Bern, GitHub michaelschulte.
 - **Data collected by**: Thorsten Pachur, Michael Schulte-Mecklenbeck, Ryan O. Murphy, and Ralph Hertwig.

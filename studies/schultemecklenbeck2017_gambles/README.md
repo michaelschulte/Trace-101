@@ -4,7 +4,7 @@ Trace-101 conversion of: Schulte-Mecklenbeck, M., Kühberger, A., Gagl, B., & Hu
 
 ## Record
 
-- **Zenodo DOI**: TODO: reserve on Zenodo
+- **Zenodo DOI**: 10.5281/zenodo.25016839
 - **Community**: [Trace-101](https://zenodo.org/communities/trace-101)
 - **Converted by**: Michael Schulte-Mecklenbeck, University of Bern, michaelschulte.
 - **Data collected by**: Michael Schulte-Mecklenbeck, Anton Kühberger, Benjamin Gagl, Florian Hutzler.

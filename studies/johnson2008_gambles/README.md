@@ -4,7 +4,7 @@ Trace-101 conversion of: Johnson, E. J., Schulte-Mecklenbeck, M., & Willemsen, M
 
 ## Record
 
-- **Zenodo DOI**: TODO: reserve on Zenodo
+- **Zenodo DOI**: 10.5281/zenodo.25016799
 - **Community**: [Trace-101](https://zenodo.org/communities/trace-101)
 - **Converted by**: Michael Schulte-Mecklenbeck, University of Bern, michaelschulte.
 - **Data collected by**: Eric J. Johnson, Michael Schulte-Mecklenbeck, Martijn C. Willemsen.
