@@ -13,7 +13,7 @@ Contributions are accepted until 30 April 2027.
 ## Repository
 
 - `studies/`: one folder per study with its documentation (`README.md`). All other files of a study (raw data, converted data, conversion script, reproduction test) are in the Zenodo record named in its README; the records are collected in the [Trace-101 community](https://zenodo.org/communities/trace-101) on Zenodo. `sample.json` shows the first trials of the converted data. The template is in `studies/_template`.
-- `tools/`: `check_study.py` checks a study folder or its Zenodo record and validates the converted data; it also runs on every pull request that adds a study. `crawl_zenodo.py` copies the Zenodo records of all studies into one folder and writes the `sample.json` files. `fetch_data.py` downloads raw data that may not be copied to Zenodo.
+- `tools/`: `check_study.py` checks a study folder or its Zenodo record and validates the converted data; it also runs on every pull request that adds a study. `crawl_zenodo.py` copies the Zenodo records of all studies into one folder and writes the `sample.json` files. `fetch_data.py` downloads raw data that may not be copied to Zenodo. `build_datasets.py` writes the dataset and trial counts on the start page from the `sample.json` files (run it after `crawl_zenodo.py`) and, given the screening list, rebuilds the table of open datasets.
 - `site/`: the project website and the schema.
 
 Contributed data are licensed under CC BY-NC-SA 4.0. Code is licensed under the MIT License.
