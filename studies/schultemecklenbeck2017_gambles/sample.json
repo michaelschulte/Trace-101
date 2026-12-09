@@ -1,0 +1,2082 @@
+{
+ "schema_version": "0.4.1",
+ "study_info": {
+  "study_id": "schultemecklenbeck2017_gambles",
+  "title": "Inducing thought processes: Bringing process measures and cognitive processes closer together",
+  "citation": "Schulte-Mecklenbeck, M., Kühberger, A., Gagl, B., & Hutzler, F. (2017). Inducing thought processes: Bringing process measures and cognitive processes closer together. Journal of Behavioral Decision Making, 30(5), 1001-1013.",
+  "doi_or_url": "https://doi.org/10.1002/bdm.2007",
+  "description": "Participants chose between two gambles with two outcomes each, shown as eight numbers on screen, while their eye movements were recorded. Each participant saw 24 gamble problems twice: once without instruction and once instructed to maximise expected value (EV) or to follow the priority heuristic (PH), between subjects. The data are the fixations on the eight numbers and the choices.",
+  "task_domain": "risky_choice",
+  "task_structure": "grid",
+  "methods": [
+   "eye_tracking"
+  ],
+  "source_tool": "EyeLink CL (SR Research)",
+  "n_participants": 48,
+  "n_trials": 2304,
+  "license": "CC-BY-NC-SA-4.0",
+  "source_license": null,
+  "sharing_status": "public",
+  "ethics_statement": null,
+  "contact": "Michael Schulte-Mecklenbeck",
+  "timing": "duration_only",
+  "time_zero": "Onset of the gamble problem screen (the source records fixation durations and their order, no onsets).",
+  "time_zero_basis": "assumed",
+  "acquisition": {
+   "granularity": "fixation",
+   "eye_tracking": {
+    "device": "EyeLink CL (SR Research), 1000 Hz",
+    "sampling_rate_hz": 1000,
+    "eye": "right",
+    "calibration": "nine-point calibration before the task; fixation check before each condition, full recalibration on failure",
+    "aoi_definition": "eight non-overlapping 60 x 60 px areas with the numbers in their centre, defined by the authors",
+    "min_duration_ms": 50,
+    "preprocessing": "fixations and saccades detected online by the EyeLink host; a custom Perl script kept the fixations that landed on one of the eight areas; fixations shorter than 50 ms were removed",
+    "setup": "chin and head rest, 52 cm viewing distance, 21 in. Iiyama Vision Master Pro 454 at 1024 x 768 px and 120 Hz, Courier New 18 pt; responses on a game pad"
+   }
+  },
+  "data_url": "https://github.com/michaelschulte/InducingCognitiveProcesses",
+  "missing_data": "The article reports 50 participants; two who could not be calibrated are not in the data.",
+  "note": "The article says that every participant did the uninstructed block (FREE, called NO in the article) first and the instructed block second; in the source file 15 participants have the instructed block first. The authors' script takes the order of the blocks from the file, so trial_order follows the file. Fixations outside the eight areas and saccades are not in the source, and there are no onsets: onset_ms is null and the choice has no time. The areas are decoded from the screen position and the stimulus code (option a = positions 1-4, the first gamble of the code); RealValue is kept in the payload of each fixation. In one version of gamble g10 (152 fixations) RealValue differs from the value at the fixated position; these fixations are flagged source_conflict."
+ },
+ "layouts": [
+  {
+   "layout_id": "board",
+   "description": "Two gambles (a, b) with two outcome-probability pairs each, shown as eight numbers in a 2 x 4 matrix, horizontal (h) or vertical (q) between subjects; positions pos1-pos8 as coded in the source.",
+   "task": "Choose the gamble you prefer: without instruction (FREE), or by the instructed strategy (EV: maximise expected value; PH: priority heuristic).",
+   "screen": {
+    "width_px": 1024,
+    "height_px": 768
+   },
+   "screens": [
+    {
+     "screen_id": "fixation_cross",
+     "label": "fixation_cross"
+    },
+    {
+     "screen_id": "gamble_problem",
+     "label": "choice_window"
+    }
+   ],
+   "options": [
+    {
+     "option_id": "a",
+     "label": "Gamble A",
+     "role": "gamble"
+    },
+    {
+     "option_id": "b",
+     "label": "Gamble B",
+     "role": "gamble"
+    }
+   ],
+   "attributes": [
+    {
+     "attribute_id": "outcome_1",
+     "role": "outcome",
+     "scale": "numeric",
+     "unit": "not reported",
+     "higher_is_better": true,
+     "observability": "displayed"
+    },
+    {
+     "attribute_id": "probability_1",
+     "role": "probability",
+     "scale": "numeric",
+     "unit": "probability",
+     "higher_is_better": true,
+     "observability": "displayed"
+    },
+    {
+     "attribute_id": "outcome_2",
+     "role": "outcome",
+     "scale": "numeric",
+     "unit": "not reported",
+     "higher_is_better": true,
+     "observability": "displayed"
+    },
+    {
+     "attribute_id": "probability_2",
+     "role": "probability",
+     "scale": "numeric",
+     "unit": "probability",
+     "higher_is_better": true,
+     "observability": "displayed"
+    }
+   ],
+   "areas": [
+    {
+     "area_id": "a.outcome_1",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "outcome_1",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "a.probability_1",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "probability_1",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "a.outcome_2",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "outcome_2",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "a.probability_2",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "probability_2",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "b.outcome_1",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "outcome_1",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "b.probability_1",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "probability_1",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "b.outcome_2",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "outcome_2",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    },
+    {
+     "area_id": "b.probability_2",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "probability_2",
+     "visibility": "always",
+     "decode_provenance": "converter_inferred"
+    }
+   ]
+  }
+ ],
+ "participants": [
+  {
+   "participant_id": "P001",
+   "source_participant_id": "1",
+   "counterbalancing": {
+    "scheme": "presentation format between subjects (orientation h: horizontal, q: vertical) and counterbalancing list l1-l8 of the positions of the outcome-probability pairs",
+    "assignment": "q_l1",
+    "mapping_known": true
+   },
+   "is_excluded": false,
+   "sessions": [
+    {
+     "session_id": "S1",
+     "trials": [
+      {
+       "trial_id": "T001",
+       "source_trial_id": null,
+       "trial_order": 1,
+       "trial_order_basis": "presentation",
+       "block_id": "FREE",
+       "condition": "FREE",
+       "factors": {
+        "condition": "FREE",
+        "group": "PH",
+        "gambletype": "loss",
+        "reasons": "one reason"
+       },
+       "is_invalid_trial": false,
+       "trace_completeness": "partial",
+       "display": {
+        "layout_id": "board",
+        "layout_variant": "q",
+        "stimulus_id": "g1",
+        "options": [
+         {
+          "option_id": "a",
+          "values": {
+           "outcome_1": -500,
+           "probability_1": 0.2,
+           "outcome_2": -800,
+           "probability_2": 0.8
+          },
+          "description": "-500 with p = 0.2, -800 with p = 0.8"
+         },
+         {
+          "option_id": "b",
+          "values": {
+           "outcome_1": -600,
+           "probability_1": 0.4,
+           "outcome_2": -820,
+           "probability_2": 0.6
+          },
+          "description": "-600 with p = 0.4, -820 with p = 0.6"
+         }
+        ],
+        "areas": [
+         {
+          "area_id": "a.outcome_1",
+          "label": "g1s1",
+          "position": {
+           "slot": "pos1"
+          },
+          "content": {
+           "value_numeric": -500
+          }
+         },
+         {
+          "area_id": "a.probability_1",
+          "label": "c1s1",
+          "position": {
+           "slot": "pos2"
+          },
+          "content": {
+           "value_numeric": 0.2
+          }
+         },
+         {
+          "area_id": "a.outcome_2",
+          "label": "g2s1",
+          "position": {
+           "slot": "pos3"
+          },
+          "content": {
+           "value_numeric": -800
+          }
+         },
+         {
+          "area_id": "a.probability_2",
+          "label": "c2s1",
+          "position": {
+           "slot": "pos4"
+          },
+          "content": {
+           "value_numeric": 0.8
+          }
+         },
+         {
+          "area_id": "b.outcome_1",
+          "label": "g1s2",
+          "position": {
+           "slot": "pos5"
+          },
+          "content": {
+           "value_numeric": -600
+          }
+         },
+         {
+          "area_id": "b.probability_1",
+          "label": "c1s2",
+          "position": {
+           "slot": "pos6"
+          },
+          "content": {
+           "value_numeric": 0.4
+          }
+         },
+         {
+          "area_id": "b.outcome_2",
+          "label": "g2s2",
+          "position": {
+           "slot": "pos7"
+          },
+          "content": {
+           "value_numeric": -820
+          }
+         },
+         {
+          "area_id": "b.probability_2",
+          "label": "c2s2",
+          "position": {
+           "slot": "pos8"
+          },
+          "content": {
+           "value_numeric": 0.6
+          }
+         }
+        ]
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 397,
+         "area_id": "a.probability_1",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.2",
+         "value_numeric": 0.2,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDa",
+          "realvalue": "0.2"
+         }
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 185,
+         "area_id": "a.probability_1",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.2",
+         "value_numeric": 0.2,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDa",
+          "realvalue": "0.2"
+         }
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 199,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 161,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-800",
+         "value_numeric": -800,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLa",
+          "realvalue": "-800"
+         }
+        },
+        {
+         "event_index": 5,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 153,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-800",
+         "value_numeric": -800,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLa",
+          "realvalue": "-800"
+         }
+        },
+        {
+         "event_index": 6,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 149,
+         "area_id": "a.probability_2",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.8",
+         "value_numeric": 0.8,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.8"
+         }
+        },
+        {
+         "event_index": 7,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 81,
+         "area_id": "a.probability_2",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.8",
+         "value_numeric": 0.8,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.8"
+         }
+        },
+        {
+         "event_index": 8,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 220,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-600",
+         "value_numeric": -600,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLb",
+          "realvalue": "-600"
+         }
+        },
+        {
+         "event_index": 9,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 120,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.4",
+         "value_numeric": 0.4,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDb",
+          "realvalue": "0.4"
+         }
+        },
+        {
+         "event_index": 10,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 224,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-820",
+         "value_numeric": -820,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wMAXb",
+          "realvalue": "-820"
+         }
+        },
+        {
+         "event_index": 11,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 251,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-820",
+         "value_numeric": -820,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wMAXb",
+          "realvalue": "-820"
+         }
+        },
+        {
+         "event_index": 12,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 332,
+         "area_id": "b.probability_2",
+         "aoi_label": "c2s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDb",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 13,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 179,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-820",
+         "value_numeric": -820,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wMAXb",
+          "realvalue": "-820"
+         }
+        },
+        {
+         "event_index": 14,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 132,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-800",
+         "value_numeric": -800,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wSMALLa",
+          "realvalue": "-800"
+         }
+        },
+        {
+         "event_index": 15,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 199,
+         "area_id": "a.probability_2",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.8",
+         "value_numeric": 0.8,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.8"
+         }
+        },
+        {
+         "event_index": 16,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 183,
+         "area_id": "a.probability_2",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.8",
+         "value_numeric": 0.8,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.8"
+         }
+        },
+        {
+         "event_index": 17,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 209,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-800",
+         "value_numeric": -800,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wSMALLa",
+          "realvalue": "-800"
+         }
+        },
+        {
+         "event_index": 18,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 130,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-820",
+         "value_numeric": -820,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wMAXb",
+          "realvalue": "-820"
+         }
+        },
+        {
+         "event_index": 19,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 217,
+         "area_id": "b.probability_2",
+         "aoi_label": "c2s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDb",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 20,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 138,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-600",
+         "value_numeric": -600,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLb",
+          "realvalue": "-600"
+         }
+        },
+        {
+         "event_index": 21,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 194,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-600",
+         "value_numeric": -600,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wSMALLb",
+          "realvalue": "-600"
+         }
+        },
+        {
+         "event_index": 22,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 97,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.4",
+         "value_numeric": 0.4,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDb",
+          "realvalue": "0.4"
+         }
+        },
+        {
+         "event_index": 23,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 228,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 24,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 148,
+         "area_id": "a.probability_1",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.2",
+         "value_numeric": 0.2,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "c2NDa",
+          "realvalue": "0.2"
+         }
+        },
+        {
+         "event_index": 25,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 506,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-600",
+         "value_numeric": -600,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wSMALLb",
+          "realvalue": "-600"
+         }
+        },
+        {
+         "event_index": 26,
+         "event_type": "choice",
+         "onset_ms": null,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": null,
+        "decode_provenance": "source"
+       },
+       "source": {
+        "gamble": "g1",
+        "task": 7,
+        "stimcode": "g1s1_-500_c1s1_0.2_g2s1_-800_c2s1_0.8_g1s2_-600_c1s2_0.4_g2s2_-820_c2s2_0.6",
+        "list": "l1",
+        "orientation": "q"
+       }
+      },
+      {
+       "trial_id": "T002",
+       "source_trial_id": null,
+       "trial_order": 2,
+       "trial_order_basis": "presentation",
+       "block_id": "FREE",
+       "condition": "FREE",
+       "factors": {
+        "condition": "FREE",
+        "group": "PH",
+        "gambletype": "loss",
+        "reasons": "one reason"
+       },
+       "is_invalid_trial": false,
+       "trace_completeness": "partial",
+       "display": {
+        "layout_id": "board",
+        "layout_variant": "q",
+        "stimulus_id": "g2",
+        "options": [
+         {
+          "option_id": "a",
+          "values": {
+           "outcome_1": -500,
+           "probability_1": 0.1,
+           "outcome_2": -900,
+           "probability_2": 0.9
+          },
+          "description": "-500 with p = 0.1, -900 with p = 0.9"
+         },
+         {
+          "option_id": "b",
+          "values": {
+           "outcome_1": -400,
+           "probability_1": 0.15,
+           "outcome_2": -880,
+           "probability_2": 0.85
+          },
+          "description": "-400 with p = 0.15, -880 with p = 0.85"
+         }
+        ],
+        "areas": [
+         {
+          "area_id": "a.probability_1",
+          "label": "c1s1",
+          "position": {
+           "slot": "pos1"
+          },
+          "content": {
+           "value_numeric": 0.1
+          }
+         },
+         {
+          "area_id": "a.outcome_1",
+          "label": "g1s1",
+          "position": {
+           "slot": "pos2"
+          },
+          "content": {
+           "value_numeric": -500
+          }
+         },
+         {
+          "area_id": "a.probability_2",
+          "label": "c2s1",
+          "position": {
+           "slot": "pos3"
+          },
+          "content": {
+           "value_numeric": 0.9
+          }
+         },
+         {
+          "area_id": "a.outcome_2",
+          "label": "g2s1",
+          "position": {
+           "slot": "pos4"
+          },
+          "content": {
+           "value_numeric": -900
+          }
+         },
+         {
+          "area_id": "b.probability_1",
+          "label": "c1s2",
+          "position": {
+           "slot": "pos5"
+          },
+          "content": {
+           "value_numeric": 0.15
+          }
+         },
+         {
+          "area_id": "b.outcome_1",
+          "label": "g1s2",
+          "position": {
+           "slot": "pos6"
+          },
+          "content": {
+           "value_numeric": -400
+          }
+         },
+         {
+          "area_id": "b.probability_2",
+          "label": "c2s2",
+          "position": {
+           "slot": "pos7"
+          },
+          "content": {
+           "value_numeric": 0.85
+          }
+         },
+         {
+          "area_id": "b.outcome_2",
+          "label": "g2s2",
+          "position": {
+           "slot": "pos8"
+          },
+          "content": {
+           "value_numeric": -880
+          }
+         }
+        ]
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 192,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "w2NDa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 101,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-900",
+         "value_numeric": -900,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wMAXa",
+          "realvalue": "-900"
+         }
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 186,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-900",
+         "value_numeric": -900,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wMAXa",
+          "realvalue": "-900"
+         }
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 232,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-880",
+         "value_numeric": -880,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "w2NDb",
+          "realvalue": "-880"
+         }
+        },
+        {
+         "event_index": 5,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 248,
+         "area_id": "b.probability_2",
+         "aoi_label": "c2s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.85",
+         "value_numeric": 0.85,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cSMALLb",
+          "realvalue": "0.85"
+         }
+        },
+        {
+         "event_index": 6,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 362,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-400",
+         "value_numeric": -400,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "w2NDb",
+          "realvalue": "-400"
+         }
+        },
+        {
+         "event_index": 7,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 201,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.15",
+         "value_numeric": 0.15,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cSMALLb",
+          "realvalue": "0.15"
+         }
+        },
+        {
+         "event_index": 8,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 156,
+         "area_id": "a.probability_1",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.1",
+         "value_numeric": 0.1,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.1"
+         }
+        },
+        {
+         "event_index": 9,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 226,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "w2NDa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 10,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 234,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-900",
+         "value_numeric": -900,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wMAXa",
+          "realvalue": "-900"
+         }
+        },
+        {
+         "event_index": 11,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 187,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-880",
+         "value_numeric": -880,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "w2NDb",
+          "realvalue": "-880"
+         }
+        },
+        {
+         "event_index": 12,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 282,
+         "area_id": "b.probability_2",
+         "aoi_label": "c2s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.85",
+         "value_numeric": 0.85,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "cSMALLb",
+          "realvalue": "0.85"
+         }
+        },
+        {
+         "event_index": 13,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 302,
+         "area_id": "a.probability_2",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.9",
+         "value_numeric": 0.9,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cMAXa",
+          "realvalue": "0.9"
+         }
+        },
+        {
+         "event_index": 14,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 258,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-880",
+         "value_numeric": -880,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "w2NDb",
+          "realvalue": "-880"
+         }
+        },
+        {
+         "event_index": 15,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 178,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-400",
+         "value_numeric": -400,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "w2NDb",
+          "realvalue": "-400"
+         }
+        },
+        {
+         "event_index": 16,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 105,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.15",
+         "value_numeric": 0.15,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "cSMALLb",
+          "realvalue": "0.15"
+         }
+        },
+        {
+         "event_index": 17,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 142,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "w2NDa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 18,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 142,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "w2NDa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 19,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 105,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-400",
+         "value_numeric": -400,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "w2NDb",
+          "realvalue": "-400"
+         }
+        },
+        {
+         "event_index": 20,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 126,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.15",
+         "value_numeric": 0.15,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "cSMALLb",
+          "realvalue": "0.15"
+         }
+        },
+        {
+         "event_index": 21,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 189,
+         "area_id": "a.probability_1",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.1",
+         "value_numeric": 0.1,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.1"
+         }
+        },
+        {
+         "event_index": 22,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 292,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-500",
+         "value_numeric": -500,
+         "payload": {
+          "nfixaoi": 5,
+          "phrelations": "w2NDa",
+          "realvalue": "-500"
+         }
+        },
+        {
+         "event_index": 23,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 160,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-400",
+         "value_numeric": -400,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "w2NDb",
+          "realvalue": "-400"
+         }
+        },
+        {
+         "event_index": 24,
+         "event_type": "choice",
+         "onset_ms": null,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": null,
+        "decode_provenance": "source"
+       },
+       "source": {
+        "gamble": "g2",
+        "task": 10,
+        "stimcode": "c1s1_0.1_g1s1_-500_c2s1_0.9_g2s1_-900_c1s2_0.15_g1s2_-400_c2s2_0.85_g2s2_-880",
+        "list": "l1",
+        "orientation": "q"
+       }
+      },
+      {
+       "trial_id": "T003",
+       "source_trial_id": null,
+       "trial_order": 3,
+       "trial_order_basis": "presentation",
+       "block_id": "FREE",
+       "condition": "FREE",
+       "factors": {
+        "condition": "FREE",
+        "group": "PH",
+        "gambletype": "loss",
+        "reasons": "one reason"
+       },
+       "is_invalid_trial": false,
+       "trace_completeness": "partial",
+       "display": {
+        "layout_id": "board",
+        "layout_variant": "q",
+        "stimulus_id": "g3",
+        "options": [
+         {
+          "option_id": "a",
+          "values": {
+           "outcome_1": -2350,
+           "probability_1": 0.4,
+           "outcome_2": -2000,
+           "probability_2": 0.6
+          },
+          "description": "-2350 with p = 0.4, -2000 with p = 0.6"
+         },
+         {
+          "option_id": "b",
+          "values": {
+           "outcome_1": -2500,
+           "probability_1": 0.45,
+           "outcome_2": -1700,
+           "probability_2": 0.55
+          },
+          "description": "-2500 with p = 0.45, -1700 with p = 0.55"
+         }
+        ],
+        "areas": [
+         {
+          "area_id": "a.outcome_1",
+          "label": "g2s1",
+          "position": {
+           "slot": "pos1"
+          },
+          "content": {
+           "value_numeric": -2350
+          }
+         },
+         {
+          "area_id": "a.probability_1",
+          "label": "c2s1",
+          "position": {
+           "slot": "pos2"
+          },
+          "content": {
+           "value_numeric": 0.4
+          }
+         },
+         {
+          "area_id": "a.outcome_2",
+          "label": "g1s1",
+          "position": {
+           "slot": "pos3"
+          },
+          "content": {
+           "value_numeric": -2000
+          }
+         },
+         {
+          "area_id": "a.probability_2",
+          "label": "c1s1",
+          "position": {
+           "slot": "pos4"
+          },
+          "content": {
+           "value_numeric": 0.6
+          }
+         },
+         {
+          "area_id": "b.outcome_1",
+          "label": "g2s2",
+          "position": {
+           "slot": "pos5"
+          },
+          "content": {
+           "value_numeric": -2500
+          }
+         },
+         {
+          "area_id": "b.probability_1",
+          "label": "c1s2",
+          "position": {
+           "slot": "pos6"
+          },
+          "content": {
+           "value_numeric": 0.45
+          }
+         },
+         {
+          "area_id": "b.outcome_2",
+          "label": "g1s2",
+          "position": {
+           "slot": "pos7"
+          },
+          "content": {
+           "value_numeric": -1700
+          }
+         },
+         {
+          "area_id": "b.probability_2",
+          "label": "c1s2",
+          "position": {
+           "slot": "pos8"
+          },
+          "content": {
+           "value_numeric": 0.55
+          }
+         }
+        ]
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 128,
+         "area_id": "a.probability_1",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.4",
+         "value_numeric": 0.4,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDa",
+          "realvalue": "0.4"
+         }
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 302,
+         "area_id": "a.probability_1",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.4",
+         "value_numeric": 0.4,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDa",
+          "realvalue": "0.4"
+         }
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 260,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2350",
+         "value_numeric": -2350,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2350"
+         }
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 146,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-2000",
+         "value_numeric": -2000,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2000"
+         }
+        },
+        {
+         "event_index": 5,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 315,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-2000",
+         "value_numeric": -2000,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2000"
+         }
+        },
+        {
+         "event_index": 6,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 233,
+         "area_id": "a.probability_2",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 7,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 184,
+         "area_id": "a.probability_2",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 8,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 165,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-2000",
+         "value_numeric": -2000,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2000"
+         }
+        },
+        {
+         "event_index": 9,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 222,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2350",
+         "value_numeric": -2350,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2350"
+         }
+        },
+        {
+         "event_index": 10,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 122,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2500",
+         "value_numeric": -2500,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wMAXb",
+          "realvalue": "-2500"
+         }
+        },
+        {
+         "event_index": 11,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 127,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2500",
+         "value_numeric": -2500,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wMAXb",
+          "realvalue": "-2500"
+         }
+        },
+        {
+         "event_index": 12,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 234,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.45",
+         "value_numeric": 0.45,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDb",
+          "realvalue": "0.45"
+         }
+        },
+        {
+         "event_index": 13,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 129,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-1700",
+         "value_numeric": -1700,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "wSMALLb",
+          "realvalue": "-1700"
+         }
+        },
+        {
+         "event_index": 14,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 406,
+         "area_id": "b.probability_2",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.55",
+         "value_numeric": 0.55,
+         "payload": {
+          "nfixaoi": 1,
+          "phrelations": "c2NDb",
+          "realvalue": "0.55"
+         }
+        },
+        {
+         "event_index": 15,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 300,
+         "area_id": "a.probability_2",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 16,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 293,
+         "area_id": "a.outcome_2",
+         "aoi_label": "g1s1",
+         "option_id": "a",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-2000",
+         "value_numeric": -2000,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2000"
+         }
+        },
+        {
+         "event_index": 17,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 286,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-1700",
+         "value_numeric": -1700,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "wSMALLb",
+          "realvalue": "-1700"
+         }
+        },
+        {
+         "event_index": 18,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 181,
+         "area_id": "b.probability_2",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.55",
+         "value_numeric": 0.55,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDb",
+          "realvalue": "0.55"
+         }
+        },
+        {
+         "event_index": 19,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 184,
+         "area_id": "a.probability_2",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 20,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 150,
+         "area_id": "a.probability_2",
+         "aoi_label": "c1s1",
+         "option_id": "a",
+         "attribute_id": "probability_2",
+         "decode_provenance": "layout",
+         "value_raw": "0.6",
+         "value_numeric": 0.6,
+         "payload": {
+          "nfixaoi": 5,
+          "phrelations": "cSMALLa",
+          "realvalue": "0.6"
+         }
+        },
+        {
+         "event_index": 21,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 144,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-1700",
+         "value_numeric": -1700,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wSMALLb",
+          "realvalue": "-1700"
+         }
+        },
+        {
+         "event_index": 22,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 127,
+         "area_id": "b.outcome_2",
+         "aoi_label": "g1s2",
+         "option_id": "b",
+         "attribute_id": "outcome_2",
+         "decode_provenance": "layout",
+         "value_raw": "-1700",
+         "value_numeric": -1700,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wSMALLb",
+          "realvalue": "-1700"
+         }
+        },
+        {
+         "event_index": 23,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 258,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.45",
+         "value_numeric": 0.45,
+         "payload": {
+          "nfixaoi": 2,
+          "phrelations": "c2NDb",
+          "realvalue": "0.45"
+         }
+        },
+        {
+         "event_index": 24,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 159,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2500",
+         "value_numeric": -2500,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wMAXb",
+          "realvalue": "-2500"
+         }
+        },
+        {
+         "event_index": 25,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 399,
+         "area_id": "a.outcome_1",
+         "aoi_label": "g2s1",
+         "option_id": "a",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2350",
+         "value_numeric": -2350,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "wSMALLa",
+          "realvalue": "-2350"
+         }
+        },
+        {
+         "event_index": 26,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 135,
+         "area_id": "b.outcome_1",
+         "aoi_label": "g2s2",
+         "option_id": "b",
+         "attribute_id": "outcome_1",
+         "decode_provenance": "layout",
+         "value_raw": "-2500",
+         "value_numeric": -2500,
+         "payload": {
+          "nfixaoi": 4,
+          "phrelations": "wMAXb",
+          "realvalue": "-2500"
+         }
+        },
+        {
+         "event_index": 27,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 198,
+         "area_id": "b.probability_1",
+         "aoi_label": "c1s2",
+         "option_id": "b",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.45",
+         "value_numeric": 0.45,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "c2NDb",
+          "realvalue": "0.45"
+         }
+        },
+        {
+         "event_index": 28,
+         "event_type": "aoi_fixation",
+         "source_method": "eye_tracking",
+         "onset_ms": null,
+         "duration_ms": 125,
+         "area_id": "a.probability_1",
+         "aoi_label": "c2s1",
+         "option_id": "a",
+         "attribute_id": "probability_1",
+         "decode_provenance": "layout",
+         "value_raw": "0.4",
+         "value_numeric": 0.4,
+         "payload": {
+          "nfixaoi": 3,
+          "phrelations": "c2NDa",
+          "realvalue": "0.4"
+         }
+        },
+        {
+         "event_index": 29,
+         "event_type": "choice",
+         "onset_ms": null,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": null,
+        "decode_provenance": "source"
+       },
+       "source": {
+        "gamble": "g3",
+        "task": 11,
+        "stimcode": "g2s1_-2350_c2s1_0.4_g1s1_-2000_c1s1_0.6_g2s2_-2500_c1s2_0.45_g1s2_-1700_c1s2_0.55",
+        "list": "l1",
+        "orientation": "q"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
