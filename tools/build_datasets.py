@@ -10,9 +10,6 @@ study_info.n_trials, read from sample.json (run tools/crawl_zenodo.py first).
 With the screening list: also rebuilds the table on site/datasets.html.
 """
 import csv, html, json, pathlib, re, sys
-from urllib.parse import urlencode
-
-NEW_ISSUE = "https://github.com/michaelschulte/OpenTrace/issues/new?"
 
 METHODS = [("eye_tracking", "Eye-tracking"), ("mouse_tracking", "Mouse-tracking"),
            ("information_board", "Information boards"), ("verbal_protocol", "Verbal protocols"),
@@ -76,15 +73,11 @@ out = []
 for _, _, _, r, methods, ready in rows:
     out.append(
         '          <tr data-method="%s" data-task="%s" data-licence="%s">'
-        '<td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td>'
-        '<td class="claim"><a href="%s">Claim</a></td></tr>' % (
+        '<td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
             " ".join(methods), r["decision_type"], "ready" if ready else "ask",
             html.escape(r["url"]), html.escape(" ".join(r["title"].split())),
             ", ".join(LABEL[m] for m in methods).capitalize(),
-            TASKS[r["decision_type"]], "Compatible" if ready else "Ask authors",
-            html.escape(NEW_ISSUE + urlencode({
-                "template": "claim.yml", "title": "Claim: " + " ".join(r["title"].split()),
-                "dataset": " ".join(r["title"].split()), "link": r["url"]}))))
+            TASKS[r["decision_type"]], "Compatible" if ready else "Ask authors"))
 
 page = SITE / "datasets.html"
 text = page.read_text(encoding="utf-8")

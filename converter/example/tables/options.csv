@@ -1,0 +1,5 @@
+display,option_id,label,role,description,value.outcome,value.probability
+problem_1,a,Gamble A,gamble,"4000 with p = 0.8, otherwise 0",4000,0.8
+problem_1,b,Gamble B,gamble,"3000 with p = 1, otherwise 0",3000,1
+problem_2,a,Gamble A,gamble,"3000 with p = 0.25, otherwise 0",3000,0.25
+problem_2,b,Gamble B,gamble,"4000 with p = 0.2, otherwise 0",4000,0.2

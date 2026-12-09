@@ -1,0 +1,7 @@
+participant,trial,trial_order,display,stimulus_id,choice_option,response,rt_ms
+101,1,1,problem_2,2,b,B,8450
+101,2,2,problem_1,1,a,A,6120
+102,1,1,problem_1,1,b,B,12030
+102,2,2,problem_2,2,a,A,9870
+103,1,1,problem_2,2,b,B,4210
+103,2,2,problem_1,1,b,B,3980

@@ -32,18 +32,16 @@
     <p class="subtitle">Who is taking part in Trace-101</p>
 
     <p>
-      Everyone who has claimed one of the
-      <a href="datasets.html">open datasets</a> is listed here
-      automatically, with the status "Claimed". When a converted dataset
-      has been accepted, the status changes to "Included"; this applies to
-      contributors' own data as well. Everyone who adds a dataset, whether
-      claimed from the list or their own, is a co-author of the database
-      article.
+      Everyone who has announced a dataset is listed here automatically,
+      with the status "In progress". When the converted dataset has been
+      accepted, the status changes to "Included". Everyone who adds a
+      dataset is a co-author of the database article.
     </p>
 
     <h2 id="list">Contributors</h2>
     <!-- Rows are added by the script at the end of the page, from the GitHub issues:
-         open claims ("Claimed") and closed issues with the label "included" ("Included"). -->
+         open issues with the label "dataset" ("In progress") and closed issues with the
+         label "included" ("Included"). -->
     <div class="table-scroll">
       <table class="contributors">
         <thead>
@@ -55,8 +53,7 @@
       </table>
     </div>
     <p>
-      To join, see the <a href="contribute.html">contribution guide</a> or
-      pick one of the <a href="datasets.html">open datasets</a>.
+      To join, see the <a href="contribute.html">contribution guide</a>.
     </p>
 
     <h2 id="leads">Project leads</h2>
@@ -80,7 +77,7 @@
   </footer>
 
   <script>
-    // Adds one row per claimed or included dataset, read from the GitHub issues of the repository.
+    // Adds one row per announced or included dataset, read from the GitHub issues of the repository.
     var REPO = 'michaelschulte/OpenTrace';
     var tbody = document.querySelector('table.contributors tbody');
 
@@ -100,39 +97,38 @@
     function hasLabel(issue, name) {
       return (issue.labels || []).some(function (l) { return l.name === name; });
     }
-    // Included: a closed issue with the label "included". Claimed: an open issue with the
-    // label "claim" or a title starting with "Claim". Included issues come first, then the
-    // earliest claim counts.
+    // Included: a closed issue with the label "included". In progress: an open issue with the
+    // label "dataset" or a title starting with "Dataset". Included issues come first.
     function relevant(issues) {
       return issues.filter(function (issue) {
         if (issue.pull_request) return false;
         issue.included = issue.state === 'closed' && hasLabel(issue, 'included');
         return issue.included ||
-               (issue.state !== 'closed' && (hasLabel(issue, 'claim') || /^claim\b/i.test(issue.title)));
+               (issue.state !== 'closed' && (hasLabel(issue, 'dataset') || /^dataset\b/i.test(issue.title)));
       }).sort(function (a, b) { return (b.included - a.included) || (a.number - b.number); });
     }
 
-    function listClaims(issues) {
-      var seen = {}, claims = [];
+    function listContributors(issues) {
+      var seen = {}, entries = [];
       relevant(issues).forEach(function (issue) {
         var m = /https:\/\/osf\.io\/([a-z0-9]+)\/?/i.exec(issue.body || '');
-        var key = m ? m[1].toLowerCase() : (issue.included ? '#' + issue.number : null);
+        var key = m ? m[1].toLowerCase() : '#' + issue.number;
         if (!key || seen[key]) return;
         seen[key] = true;
-        claims.push({
+        entries.push({
           name: field(issue.body, 'Name') || issue.user.login, login: issue.user.login,
           affiliation: field(issue.body, 'Affiliation'),
           dataset: field(issue.body, 'Dataset') || field(issue.body, 'Study') ||
-                   issue.title.replace(/^(claim|dataset):?\s*/i, ''),
+                   issue.title.replace(/^dataset:?\s*/i, ''),
           link: m ? 'https://osf.io/' + m[1].toLowerCase() + '/' : null,
-          status: issue.included ? 'Included' : 'Claimed', issue: issue.html_url
+          status: issue.included ? 'Included' : 'In progress', issue: issue.html_url
         });
       });
-      if (!claims.length) return;
-      claims.sort(function (a, b) { return a.name.localeCompare(b.name) || a.dataset.localeCompare(b.dataset); });
+      if (!entries.length) return;
+      entries.sort(function (a, b) { return a.name.localeCompare(b.name) || a.dataset.localeCompare(b.dataset); });
       var empty = tbody.querySelector('td.empty');
       if (empty) empty.parentNode.remove();
-      claims.forEach(function (c) {
+      entries.forEach(function (c) {
         var row = document.createElement('tr');
         var name = cell(row, c.name + ' ');
         var h = document.createElement('a');
@@ -157,7 +153,7 @@
         .catch(function () { done(all); });
     }
     loadIssues('state=open', 1, [], function (open) {
-      loadIssues('state=closed&labels=included', 1, open, listClaims);
+      loadIssues('state=closed&labels=included', 1, open, listContributors);
     });
   </script>
 

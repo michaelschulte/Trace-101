@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contribute — Trace-101</title>
-  <meta name="description" content="How to contribute a dataset to Trace-101: required files, folder structure, and the pull-request procedure.">
+  <meta name="description" content="How to contribute your own process-tracing dataset to Trace-101, step by step: announce it, convert it with the Python or R converter or with an LLM, check it, and publish it on Zenodo.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='8' cy='22' r='4' fill='%23ff4d00'/%3E%3Ccircle cx='17' cy='10' r='5' fill='%23ff4d00'/%3E%3Ccircle cx='26' cy='18' r='3' fill='%23ff4d00'/%3E%3Cpath d='M8 22 L17 10 L26 18' stroke='%23ff4d00' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
 </head>
@@ -29,124 +29,427 @@
   <main id="main" class="wrap doc">
 
     <h1>Contribution guide</h1>
-    <p class="subtitle">How to add a dataset to Trace-101</p>
+    <p class="subtitle">How to add your dataset to Trace-101, step by step</p>
+
+    <div class="callout">
+      <p>
+        <strong>Beta phase.</strong> For now, Trace-101 takes <strong>your own
+        data</strong>: studies that you or your lab collected. We contact the
+        authors of the <a href="datasets.html">open datasets</a> directly
+        and invite them to contribute.
+      </p>
+    </div>
 
     <p>
       A contribution has two parts. All files of the study (raw data,
-      converted data, and scripts) are published as one record on
-      <a href="https://zenodo.org/">Zenodo</a>. The description of the
+      converted data, scripts) are published as one record on
+      <a href="https://zenodo.org/">Zenodo</a>. A short description of the
       study, one README file, is added to the repository on
-      <a href="https://github.com/michaelschulte/OpenTrace">GitHub</a>. Both can be done in the browser. Please read
-      the <a href="index.html#scope">scope</a> and the
-      <a href="index.html#terms">terms of participation</a> first.
-      Contributions are accepted until 30&nbsp;April&nbsp;2027.
+      <a href="https://github.com/michaelschulte/OpenTrace">GitHub</a>.
+      Everything can be done in the browser except running the scripts.
+      Everyone who adds a dataset is a co-author of the database article
+      (see the <a href="index.html#terms">terms</a>). Contributions are
+      accepted until 30&nbsp;April&nbsp;2027.
     </p>
 
-    <h2 id="before">Before you start</h2>
-    <p>
-      Every contribution starts with an issue on GitHub, so that no dataset
-      is processed twice. There are two cases.
-    </p>
-
-    <h3 id="claimed">A dataset from the list of open datasets</h3>
-    <ol>
-      <li>In the <a href="datasets.html">list</a>, click Claim in the row of the dataset, add your name, and submit the issue. The list and the <a href="contributors.html">contributors page</a> then show the dataset as claimed by you. No confirmation is needed.</li>
-      <li>Check the licence on the page of the dataset. If the licence column says "Ask authors", write to the authors before you begin, and keep their written <a href="#permission">agreement</a>: it becomes part of the record.</li>
-      <li>Download the raw data from the link in the row.</li>
+    <h2 id="overview">The steps at a glance</h2>
+    <ol class="overview">
+      <li><a href="#step-fit">Check that your dataset fits</a></li>
+      <li><a href="#step-announce">Announce it on GitHub</a></li>
+      <li><a href="#step-folder">Set up the study folder</a></li>
+      <li><a href="#step-convert">Convert the data</a></li>
+      <li><a href="#step-test">Write the reproduction test</a></li>
+      <li><a href="#step-readme">Fill in the README</a></li>
+      <li><a href="#step-doi">Reserve a DOI on Zenodo</a></li>
+      <li><a href="#step-check">Check the folder</a></li>
+      <li><a href="#step-publish">Publish the Zenodo record</a></li>
+      <li><a href="#step-pr">Add the README to GitHub</a></li>
+      <li><a href="#step-review">Review</a></li>
     </ol>
     <p>
-      If you cannot finish a dataset, release it: click Release in its row
-      and close the issue. The dataset is then open to others again.
+      You need: a <a href="https://github.com/signup">GitHub account</a>,
+      a <a href="https://zenodo.org/signup/">Zenodo account</a>, and
+      <a href="https://www.python.org/downloads/">Python</a>&nbsp;3.8 or later
+      or <a href="https://cran.r-project.org/">R</a>&nbsp;4.0 or later on your
+      computer.
     </p>
 
-    <h3 id="own">Your own data, or a dataset that is not on the list</h3>
-    <ol>
-      <li>Check the <a href="https://github.com/michaelschulte/OpenTrace/issues">open issues</a> to make sure that nobody is already processing the dataset.</li>
-      <li><a href="https://github.com/michaelschulte/OpenTrace/issues/new?template=dataset.yml">Announce the dataset</a> in a new issue that names the study, the method, and the source of the data. Wait for a short confirmation before you begin.</li>
-      <li>Confirm that you may share the data and the stimuli. Using copyrighted stimuli in a laboratory study does not by itself give the right to publish them online.</li>
+    <h2 id="steps">Step by step</h2>
+    <ol class="steps">
+
+      <li id="step-fit">
+        <h3>Check that your dataset fits</h3>
+        <ol>
+          <li><strong>Decision research</strong>, broadly understood: preferences, judgments, perceptual, memory and language responses all count (see the <a href="index.html#scope">scope</a>).</li>
+          <li><strong>Process data for single trials</strong>: eye-tracking, mouse-tracking, information boards (Mouselab), verbal protocols, physiological measures, or at least response times per trial. Averages across trials are not enough.</li>
+          <li><strong>Shareable</strong>: the consent of the participants and the ethics approval allow publication of anonymised data, and you have the right to publish the stimuli you include. Using copyrighted stimuli in the lab does not by itself give the right to publish them.</li>
+          <li><strong>Large enough to be useful</strong>: not a pilot with a handful of participants.</li>
+        </ol>
+        <p>Unsure? Ask in the issue of step&nbsp;2 before you start.</p>
+      </li>
+
+      <li id="step-announce">
+        <h3>Announce your dataset on GitHub</h3>
+        <ol>
+          <li>Look at the <a href="https://github.com/michaelschulte/OpenTrace/issues">open issues</a> to make sure nobody is already working on the same data.</li>
+          <li>Open a <a href="https://github.com/michaelschulte/OpenTrace/issues/new?template=dataset.yml">new issue with the dataset form</a>. Name the study, the methods, where the raw data are, their licence and their size, and your name and affiliation as they should appear on the contributors page.</li>
+          <li>Propose a <strong>study ID</strong> of the form <code>authorYEAR_keyword</code>: the first author's family name, the year of the article, and one word for the task, all lower case, for example <code>smith2020_gambles</code>.</li>
+          <li>Wait for a short reply from a maintainer. It confirms that the dataset fits and fixes the study ID. Then start.</li>
+        </ol>
+        <p>The issue stays open while you work. Use it for all questions.</p>
+      </li>
+
+      <li id="step-folder">
+        <h3>Set up the study folder on your computer</h3>
+        <ol>
+          <li><a href="https://github.com/michaelschulte/OpenTrace/archive/refs/heads/main.zip">Download the Trace-101 repository</a> as a ZIP file and unpack it. It contains the converter, the template, the checking tool and the schema.</li>
+          <li>Create a folder named after your study ID, and in it a folder <code>original_data</code>.</li>
+          <li>Copy all data files of the study into <code>original_data/</code>, unaltered: the data, the codebook, and your analysis scripts if you share them. Leave out articles, figures, and large or copyrighted stimulus files.</li>
+          <li>Copy <code>studies/_template/README.md</code> from the repository into your folder.</li>
+        </ol>
+<pre><code>smith2020_gambles/
+├── README.md              from the template; you fill it in (step 6)
+├── original_data/         your raw files, unaltered
+├── preprocess_data.py     conversion script (or .R)          step 4
+├── csv_to_study.py        the converter, if you use it (or .R) step 4
+├── processed_data/
+│   └── study.json         written by the conversion script
+└── test_reproduction.py   reproduction test (or .R)          step 5</code></pre>
+        <p class="note">Check the raw files for identifying information (names, e-mail addresses, IP addresses, exact birth dates, platform IDs such as Prolific or MTurk IDs) and remove it before you continue. This is the only change allowed to the raw files; mention it in the README.</p>
+      </li>
+
+      <li id="step-convert">
+        <h3>Convert the data</h3>
+        <p>
+          The converted data are one file, <code>processed_data/study.json</code>,
+          in the <a href="standard.html">Trace-101 format</a>. It is written by
+          a script, <code>preprocess_data.py</code> or <code>preprocess_data.R</code>,
+          that reads only <code>original_data/</code> and runs without manual
+          steps, so that anyone can repeat the conversion. Read the
+          <a href="standard.html#rules">conversion rules</a> once before you
+          begin. There are three ways to write the script; choose one.
+        </p>
+
+        <details open id="convert-python">
+          <summary>Option A: the converter in Python</summary>
+          <p>
+            You arrange your data in a few simple CSV tables; the converter
+            builds <code>study.json</code> from them and checks it. It needs
+            only Python, no extra packages.
+          </p>
+          <ol>
+            <li>Install <a href="https://www.python.org/downloads/">Python 3.8 or later</a>. Check it in a terminal (Windows: PowerShell) with <code>python3 --version</code> (on Windows <code>python --version</code>).</li>
+            <li>Copy <code>converter/csv_to_study.py</code> from the repository into your study folder.</li>
+            <li>Open the worked example, <code>converter/example/</code>: fictional raw data in <code>original_data/</code>, the script <code>preprocess_data.py</code>, the tables it writes in <code>tables/</code>, and the result in <code>processed_data/study.json</code>. Run it once to see how it works:
+<pre><code>cd path/to/OpenTrace-main/converter/example
+python3 preprocess_data.py</code></pre></li>
+            <li>Copy the example's <code>preprocess_data.py</code> into your folder and adapt it. It reads your raw files and writes these tables into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.
+              <div class="table-scroll"><table>
+                <thead><tr><th>Table</th><th>One row per</th><th>Needed</th></tr></thead>
+                <tbody>
+                  <tr><td><code>study.csv</code></td><td>field of the study information (columns <code>field</code>, <code>value</code>): reference, task, methods, licences, time zero</td><td>always</td></tr>
+                  <tr><td><code>trials.csv</code></td><td>trial: participant, trial, display, response, response time, design factors</td><td>always</td></tr>
+                  <tr><td><code>participants.csv</code></td><td>participant: age, gender, exclusions</td><td>if known</td></tr>
+                  <tr><td><code>options.csv</code></td><td>option of a display: what could be chosen, with its values</td><td>if there are options</td></tr>
+                  <tr><td><code>areas.csv</code></td><td>area of a display: boxes, areas of interest, buttons</td><td>if events refer to areas</td></tr>
+                  <tr><td><code>attributes.csv</code></td><td>attribute: outcome, probability, price</td><td>optional</td></tr>
+                  <tr><td><code>events.csv</code></td><td>row of process data: visit, fixation, click</td><td>if there are process data</td></tr>
+                </tbody>
+              </table></div>
+            </li>
+            <li>The last line of the script runs the converter:
+<pre><code>from csv_to_study import convert
+convert("tables", "processed_data/study.json")</code></pre></li>
+            <li>Run your script from your study folder:
+<pre><code>cd path/to/smith2020_gambles
+python3 preprocess_data.py</code></pre>
+              If something is wrong, the converter stops and names the file, the line and the column, for example <code>events.csv line 12: area a.outcom is not an area of the trial's display</code>. Correct your script and run it again until it reports <code>wrote processed_data/study.json</code>.</li>
+            <li>Optional: with the package <code>jsonschema</code> (<code>pip install jsonschema</code>) and <code>site/schema/study.schema.json</code> copied next to the converter, it also validates the result. Step&nbsp;8 does this in any case.</li>
+          </ol>
+        </details>
+
+        <details id="convert-r">
+          <summary>Option B: the converter in R</summary>
+          <p>
+            The same converter for R. It writes the same <code>study.json</code>
+            as the Python version and needs the package <code>jsonlite</code>.
+          </p>
+          <ol>
+            <li>Install <a href="https://cran.r-project.org/">R 4.0 or later</a> (and, if you like, RStudio). In R, run <code>install.packages("jsonlite")</code> once.</li>
+            <li>Copy <code>converter/csv_to_study.R</code> from the repository into your study folder.</li>
+            <li>Open the worked example, <code>converter/example/</code>, and run its <code>preprocess_data.R</code> once, in a terminal:
+<pre><code>cd path/to/OpenTrace-main/converter/example
+Rscript preprocess_data.R</code></pre>
+              or in RStudio: set the working directory to the example folder (Session › Set Working Directory) and click Source.</li>
+            <li>Copy the example's <code>preprocess_data.R</code> into your folder and adapt it. It reads your raw files and writes the tables listed under option A into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.</li>
+            <li>The last lines of the script run the converter:
+<pre><code>source("csv_to_study.R")
+csv_to_study("tables", "processed_data/study.json")</code></pre></li>
+            <li>Run your script from your study folder with <code>Rscript preprocess_data.R</code>, or Source it in RStudio with the study folder as working directory. If something is wrong, the converter stops and names the file, the line and the column. Correct and run again until it reports <code>wrote processed_data/study.json</code>.</li>
+          </ol>
+          <p class="note">Write the tables with <code>write.csv(..., row.names = FALSE, na = "")</code>, so that empty cells stay empty. Write the text <code>NA</code> only where a value is unknown.</p>
+        </details>
+
+        <details id="convert-llm">
+          <summary>Option C: let an LLM write the script</summary>
+          <p>
+            An AI assistant (Claude, ChatGPT, Gemini, or a coding assistant in
+            your editor) can write the conversion script for you. Use this
+            option also when your data contain what the converter does not
+            cover: raw gaze or cursor samples, physiological signals, trees or
+            networks, or coded verbal protocols. You remain responsible for
+            the result: read the script, run it yourself, and check it in
+            step&nbsp;8.
+          </p>
+          <p>
+            <strong>Protect your participants.</strong> Do not upload
+            participant data to an AI service unless the consent and the
+            rules of your institution allow it. The assistant needs the
+            structure of the files, not the data: give it the column names,
+            the codebook, and five to ten rows in which you have replaced IDs
+            and free text. Then run its script on your own computer.
+          </p>
+          <ol>
+            <li>Choose prompt&nbsp;1 if the converter covers your data (the assistant writes the tables, the converter does the rest), otherwise prompt&nbsp;2.</li>
+            <li>Copy the prompt, replace the parts in [brackets], and attach the files it names.</li>
+            <li>Answer the assistant's questions about your data. Do not let it guess the meaning of codes.</li>
+            <li>Save the script as <code>preprocess_data.py</code> or <code>.R</code> in your study folder, run it, and correct it with the assistant until it runs.</li>
+            <li>Prompts&nbsp;3 and&nbsp;4 help with the reproduction test (step&nbsp;5) and the README (step&nbsp;6).</li>
+          </ol>
+
+          <h4>Prompt 1: a script that builds the converter's tables</h4>
+          <p class="note">Attach: <code>converter/README.md</code>, the example's <code>preprocess_data.py</code> (or <code>.R</code>), your codebook, and a few anonymised rows of each raw file.</p>
+<pre class="copyable"><code>I am converting a process-tracing dataset to the Trace-101 format. Trace-101
+provides a converter (csv_to_study.py / csv_to_study.R) that turns a set of
+simple CSV tables into the final study.json. The attached README describes
+these tables exactly; the attached preprocess_data script is a worked example.
+
+Write a [Python / R] script, preprocess_data.[py / R], that
+1. reads my raw files from the folder original_data/ (relative paths only),
+2. writes the tables study.csv, trials.csv, participants.csv, options.csv,
+   areas.csv, attributes.csv and events.csv into the folder tables/,
+   using only the columns that the README lists (and its prefixed columns),
+3. calls the converter as in the example, writing processed_data/study.json.
+
+My study:
+- Reference: [full reference of the article]
+- Method: [e.g. eye-tracking, EyeLink 1000, 500 Hz; or MouselabWEB]
+- Task: [two or three sentences: what participants saw and what they chose]
+- Raw files: [file name: what one row is; repeat for every file]
+- Time stamps: [unit and zero point, e.g. ms from the onset of the display]
+- Exclusions by the authors: [which participants/trials, and how they are coded]
+
+Rules:
+- One row of process data in the source becomes one row of events.csv.
+  Never merge, split, drop or invent rows.
+- Keep the source's names for areas, options, attributes and factors, in
+  lower case with underscores, unless a name reveals the correct answer or
+  the response (then name it by content or position).
+- Write NA for values that are unknown; leave a cell empty if the field
+  does not apply.
+- Flag exclusions (is_excluded, is_invalid); do not delete them.
+- Do not guess. Where the meaning of a code is not documented, stop and
+  list it as a question for me, and mark the place in the script with a
+  comment starting with "QUESTION:".
+- Comment every recoding decision.
+
+Before writing the script, list how each raw column maps to a table column,
+and ask me about everything that is unclear.</code></pre>
+
+          <h4>Prompt 2: a script that writes study.json directly</h4>
+          <p class="note">Attach: <a href="schema/study.schema.json"><code>study.schema.json</code></a>, the <a href="standard.html#rules">conversion rules</a> (saved as PDF or text), one converted example (<code>studies/*/sample.json</code> in the repository), your codebook, and a few anonymised rows.</p>
+<pre class="copyable"><code>I am converting a process-tracing dataset to the Trace-101 format. The
+attached JSON Schema (study.schema.json, version 0.4.1) defines the target
+file, study.json; the attached rules explain how to convert; the attached
+sample.json shows a converted study.
+
+Write a [Python / R] script, preprocess_data.[py / R], that reads my raw files
+from original_data/ (relative paths only) and writes processed_data/study.json,
+valid against the schema. Use only [the standard library / base R and
+jsonlite] unless a package is really needed.
+
+My study:
+- Reference: [full reference]
+- Method: [method, device, sampling rate]
+- Task: [what participants saw and what they chose]
+- Raw files: [file name: what one row is]
+- Time stamps: [unit and zero point]
+- Exclusions by the authors: [which, and how they are coded]
+
+Follow the general rules in the description at the top of the schema and
+the description of every field you fill. In particular:
+- Participant IDs P001, P002, ... in order of first appearance; trial IDs
+  T001, ... by presentation order; events numbered 1, 2, 3, ... per trial.
+- One source row of process data = one event (or one sample row).
+- Unknown = null; a field that does not apply is left out.
+- Every trial with a response has exactly one event of type "choice".
+- Do not add events, positions or values that are only implied by the design.
+- Mark everything you inferred (decode_provenance "converter_inferred" or a
+  note) and keep source variables without a field in "source".
+- Do not guess the meaning of undocumented codes: ask me.
+
+First list the mapping from raw columns to schema fields and your questions.
+Write the script only after I have answered.</code></pre>
+
+          <h4>Prompt 3: the reproduction test</h4>
+          <p class="note">Attach: your <code>preprocess_data</code> script, this page's description of the <a href="#test">reproduction test</a>, and the passages of the article with the results.</p>
+<pre class="copyable"><code>Write test_reproduction.[py / R] for my Trace-101 conversion. It must
+1. compute from the RAW files in original_data/ (without using code from
+   preprocess_data) and from processed_data/study.json: the number of
+   participants and trials, the number of rows of process data, the
+   distribution of responses, and [a process measure, e.g. the total dwell
+   time per area]; print both and fail (non-zero exit) if any differ;
+2. compute from study.json these results of the article and print them next
+   to the published values: [result 1, location in the article, published
+   value; result 2, ...]. Descriptive values are enough; no model refits.
+Print a table that I can copy into the Reproduction section of the README.</code></pre>
+
+          <h4>Prompt 4: the README</h4>
+          <p class="note">Attach: <code>studies/_template/README.md</code>, your <code>preprocess_data</code> script, the output of <code>test_reproduction</code>, and your codebook.</p>
+<pre class="copyable"><code>Fill in this Trace-101 README template for my conversion. Use the script to
+describe the mapping of raw variables to the Trace-101 fields, the codebook
+to describe the raw files, and the test output for the Reproduction table.
+Keep the structure and the headings of the template. Do not invent facts:
+where you need information you do not have (licences, dates, who agreed),
+leave the TODO in place and list these points at the end.</code></pre>
+          <p class="note">The prompts are also in the repository: <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/LLM_PROMPTS.md"><code>converter/LLM_PROMPTS.md</code></a>.</p>
+        </details>
+
+        <p>Whichever option you choose:</p>
+        <ul>
+          <li>Keep every participant, trial and row of process data. Flag exclusions (<code>is_excluded</code>, <code>is_invalid</code>); do not delete them.</li>
+          <li>Unknown values are <code>NA</code> in the tables (<code>null</code> in the JSON). Do not fill in values that the data or the article do not state.</li>
+          <li>Comment the script wherever you make a decision, for example how a code was recoded.</li>
+        </ul>
+      </li>
+
+      <li id="step-test">
+        <h3>Write the reproduction test</h3>
+        <p>Save it as <code>test_reproduction.py</code> or <code>.R</code> in your folder. It has two parts.</p>
+        <ol>
+          <li><strong>Raw and converted data agree (required).</strong> Compute the same quantities once from the raw files and once from <code>study.json</code>: the number of participants and trials, the number of rows of process data, the distribution of responses, and at least one process measure (for example the total dwell time per area; with response times only, the mean response time per condition). Compute the raw side directly from the raw files, not with code from the conversion script. The test fails if any quantity differs.</li>
+          <li><strong>Comparison with the article (reported).</strong> Compute one to three main results of the article from <code>study.json</code>, at least one of them a process result, and print them next to the published values. Descriptive values are enough. A difference does not prevent acceptance, but you explain it in the README. For an unpublished study this part is left out.</li>
+        </ol>
+        <p>Run it: <code>python3 test_reproduction.py</code> or <code>Rscript test_reproduction.R</code>.</p>
+      </li>
+
+      <li id="step-readme">
+        <h3>Fill in the README</h3>
+        <ol>
+          <li>Open <code>README.md</code> (from the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a>) and replace every <code>TODO</code>: the original study, the source and licences, what each raw file contains, how the raw variables map to Trace-101, what was not converted, the results of the reproduction test, and how to run the scripts.</li>
+          <li>Leave the Zenodo DOI open for now; you get it in step&nbsp;7.</li>
+          <li>A finished example: <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/johnson2008_gambles/README.md"><code>studies/johnson2008_gambles/README.md</code></a>.</li>
+        </ol>
+      </li>
+
+      <li id="step-doi">
+        <h3>Reserve a DOI on Zenodo</h3>
+        <ol>
+          <li>Log in to <a href="https://zenodo.org/">Zenodo</a> and click <strong>New upload</strong>.</li>
+          <li>Under "Do you already have a DOI?", choose <strong>No</strong> and click <strong>Get a DOI now!</strong>. Zenodo reserves a DOI such as <code>10.5281/zenodo.1234567</code>.</li>
+          <li>Enter the DOI in the README under Record. Do not publish the draft yet; it stays saved.</li>
+        </ol>
+      </li>
+
+      <li id="step-check">
+        <h3>Check the folder</h3>
+        <p>The checking tool validates <code>study.json</code> against the schema, checks the rules of the standard that the schema cannot express, and puts the files for Zenodo into a folder <code>upload/</code>. It needs Python and the package <code>jsonschema</code>, also if you converted in R.</p>
+        <ol>
+          <li>Install the package once: <code>pip install jsonschema</code> (or <code>python3 -m pip install jsonschema</code>).</li>
+          <li>Run your conversion script and your reproduction test one last time, so that <code>processed_data/study.json</code> is current.</li>
+          <li>Run the tool from the unpacked repository:
+<pre><code>cd path/to/OpenTrace-main
+python3 tools/check_study.py path/to/smith2020_gambles --pack</code></pre></li>
+          <li>Read the output. <strong>Problems</strong> must be solved: correct your script, run it again, and repeat the check. <strong>Notes</strong> point to conventions of the standard that your file does not follow; follow them where you can, or explain in the README why not.</li>
+          <li>When there are no problems left, the folder <code>upload/</code> contains the files for the record: <code>README.md</code>, <code>original_data.zip</code>, <code>processed_data.zip</code>, your two scripts, the converter if you used it, and <code>permission.txt</code> if there is one.</li>
+        </ol>
+      </li>
+
+      <li id="step-publish">
+        <h3>Publish the Zenodo record</h3>
+        <ol>
+          <li>Open your draft on Zenodo and upload all files from <code>upload/</code>.</li>
+          <li>Fill in the description as in the table below.
+            <div class="table-scroll"><table id="metadata">
+              <thead><tr><th>Field</th><th>Content</th></tr></thead>
+              <tbody>
+                <tr><td>Resource type</td><td>Dataset</td></tr>
+                <tr><td>Title</td><td>"Trace-101 conversion of" and the short reference, for example "Trace-101 conversion of Smith et al. (2020)"</td></tr>
+                <tr><td>Creators</td><td>You, and everyone else who prepared the conversion</td></tr>
+                <tr><td>Description</td><td>The full reference of the original study, and the sentence "The raw data were collected by the authors of the original study."</td></tr>
+                <tr><td>Licences</td><td>All that apply: the licence of the raw data, CC BY-NC-SA 4.0 for the converted data, MIT for the scripts</td></tr>
+                <tr><td>Related works</td><td>The original dataset with the relation "Is derived from", and the original article with the relation "Cites"; use DOIs where there are some</td></tr>
+              </tbody>
+            </table></div>
+          </li>
+          <li>Click <strong>Publish</strong>.</li>
+          <li>On the page of the published record, open the menu, choose <strong>Submit to community</strong>, and select <a href="https://zenodo.org/communities/trace-101">Trace-101</a>.</li>
+        </ol>
+        <p class="note">Your data are larger than 50&nbsp;GB, or the raw data may not be copied? See <a href="#large">special cases</a> below.</p>
+      </li>
+
+      <li id="step-pr">
+        <h3>Add the README to GitHub</h3>
+        <ol>
+          <li>Open the <a href="https://github.com/michaelschulte/OpenTrace/new/main/studies">studies folder</a> on GitHub (you need to be logged in).</li>
+          <li>As the file name, enter your study ID followed by <code>/README.md</code>, for example <code>smith2020_gambles/README.md</code>.</li>
+          <li>Paste the text of your README, the same as in the Zenodo record.</li>
+          <li>Click <strong>Commit changes…</strong> and then <strong>Propose changes</strong>. GitHub opens a pull request.</li>
+          <li>In the pull request, enter the number of your issue from step&nbsp;2 (for example <code>#42</code>), tick the checklist, and click <strong>Create pull request</strong>.</li>
+        </ol>
+        <p>Do not add data or scripts to the repository; they are in the Zenodo record.</p>
+      </li>
+
+      <li id="step-review">
+        <h3>Review</h3>
+        <ol>
+          <li>An automatic check runs on the pull request. It reads the DOI from the README, checks that the record has the required files, and validates <code>study.json</code>. The result appears in the pull request within minutes.</li>
+          <li>A maintainer downloads the record, runs your conversion script and reproduction test, and reads the README. Comments are made on the pull request.</li>
+          <li>To correct something, create a new version of the record on Zenodo (<strong>New version</strong>), enter its new DOI in the README on GitHub, and the check runs again.</li>
+          <li>When everything passes, the maintainer accepts the record into the Trace-101 community, merges the pull request, and closes your issue with the label "included". You are then listed on the <a href="contributors.html">contributors page</a>.</li>
+        </ol>
+      </li>
+
     </ol>
-    <p>
-      In both cases the issue stays open while you work on the dataset.
-      It is closed by a maintainer when the dataset has been accepted.
-    </p>
 
-    <h2 id="record">The Zenodo record</h2>
-    <p>
-      Each study has one Zenodo record. The contributor creates and
-      publishes it, and submits it to the
-      <a href="https://zenodo.org/communities/trace-101">Trace-101 community</a> on Zenodo. The record contains
-      everything needed to repeat the conversion.
-    </p>
+    <h2 id="reference">Details</h2>
+
+    <h3 id="record">What the Zenodo record contains</h3>
     <div class="table-scroll">
       <table>
         <thead>
           <tr><th>File</th><th>Requirements</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td><code>README.md</code></td>
-            <td>Follows the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a>: the original study, source and licences, content of each raw file, how raw variables map to the standard, what was not converted, the reproduction results, and how to run the scripts.</td>
-          </tr>
-          <tr>
-            <td><code>original_data.zip</code></td>
-            <td>All data files of the source, unaltered, with the codebook and the authors' analysis scripts if they are shared. Articles, figures, and stimulus files that are large or copyrighted are left out.</td>
-          </tr>
-          <tr>
-            <td><code>processed_data.zip</code></td>
-            <td>The same data in the Trace-101 format: one file, <code>study.json</code>, that validates against the <a href="schema/study.schema.json">schema</a> and follows the <a href="standard.html#rules">conversion rules</a>. No data are removed or aggregated. Exclusions are flagged, not deleted. Participant IDs are pseudonymised.</td>
-          </tr>
-          <tr>
-            <td><code>preprocess_data.py</code> or <code>.R</code></td>
-            <td>The conversion script. Reads only <code>original_data/</code> and writes <code>processed_data/study.json</code>, with no manual steps. Uses relative paths and is commented where recoding decisions are made.</td>
-          </tr>
-          <tr>
-            <td><code>test_reproduction.py</code> or <code>.R</code></td>
-            <td>Compares the raw data, the converted data, and the original article. See <a href="#test">reproduction test</a>.</td>
-          </tr>
-          <tr>
-            <td><code>permission.txt</code> or <code>.pdf</code></td>
-            <td>Only if the authors of the original study had to agree: their written agreement. See <a href="#permission">agreement of the authors</a>.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>
-      A Zenodo record can hold 50&nbsp;GB. If your data are larger, mention
-      this in your issue. If a project contains several experiments and only
-      some of them have process data, convert those and list the others in
-      the README under "Not converted". If your data contain a variable that
-      the <a href="standard.html">data standard</a> does not cover, describe
-      it in your issue.
-    </p>
-
-    <h3 id="metadata">Description of the record</h3>
-    <p>
-      The record is yours: you are its author, and the original study is
-      credited as its source, as in a reanalysis.
-    </p>
-    <div class="table-scroll">
-      <table>
-        <thead>
-          <tr><th>Field</th><th>Content</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Resource type</td><td>Dataset</td></tr>
-          <tr><td>Title</td><td>Trace-101 conversion of, followed by the short reference, for example "Trace-101 conversion of Smith et al. (2020)"</td></tr>
-          <tr><td>Creators</td><td>The person or persons who prepared the conversion.</td></tr>
-          <tr><td>Description</td><td>The full reference of the original study, and the sentence "The raw data were collected by the authors of the original study."</td></tr>
-          <tr><td>Licences</td><td>All that apply: the licence of the raw data, CC BY-NC-SA 4.0 for the converted data, and MIT for the scripts. The README states which licence applies to which files.</td></tr>
-          <tr><td>Related works</td><td>The original dataset, with the relation "Is derived from", and the original article, with the relation "Cites". Use the DOI where there is one.</td></tr>
+          <tr><td><code>README.md</code></td><td>Follows the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a> and names the DOI of the record.</td></tr>
+          <tr><td><code>original_data.zip</code></td><td>All data files of the source, unaltered except for removed identifying information, with the codebook and analysis scripts if shared.</td></tr>
+          <tr><td><code>processed_data.zip</code></td><td><code>study.json</code>, valid against the <a href="schema/study.schema.json">schema</a> and following the <a href="standard.html#rules">conversion rules</a>. No data removed or aggregated; exclusions flagged; participant IDs pseudonymised.</td></tr>
+          <tr><td><code>preprocess_data.py</code> or <code>.R</code></td><td>The conversion script. Reads only <code>original_data/</code>, writes <code>processed_data/study.json</code>, no manual steps, relative paths, commented decisions.</td></tr>
+          <tr><td><code>csv_to_study.py</code> or <code>.R</code></td><td>Only if you used the converter.</td></tr>
+          <tr><td><code>test_reproduction.py</code> or <code>.R</code></td><td>The <a href="#test">reproduction test</a>.</td></tr>
+          <tr><td><code>permission.txt</code> or <code>.pdf</code></td><td>Only if others collected the data: their written <a href="#permission">agreement</a>.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3 id="permission">Agreement of the authors</h3>
+    <h3 id="test">The reproduction test</h3>
     <p>
-      If the data were collected by others and their licence does not
-      already allow the use ("Ask authors" in the
-      <a href="datasets.html">list</a>), the agreement of the authors must
-      be documented in the record. Ask one of the authors to reply in
-      writing with a statement of this kind:
+      Part 1 (required): the same quantities computed from the raw files and
+      from <code>study.json</code> agree: participants, trials, rows of process
+      data, distribution of responses, and at least one process measure.
+      Where a raw file holds rounded values, means may be compared within the
+      precision of that file. Part 2 (reported): one to three main results of
+      the article, at least one of them a process result, next to the
+      published values. If the article reports a result only in a figure or
+      as a model coefficient, compare the direction of the effect and say so
+      in the README. Undocumented exclusions are a common reason for
+      differences.
+    </p>
+
+    <h3 id="permission">If others collected part of the data</h3>
+    <p>
+      If co-authors or another lab collected the data, they must agree to the
+      publication. Ask one of them to reply in writing:
     </p>
 <pre><code>I agree that the data of [reference of the study] are converted to the
 Trace-101 format and published under CC BY-NC-SA 4.0, and that a copy
@@ -155,128 +458,46 @@ of all authors. This statement may be published with the data.
 
 [name, date]</code></pre>
     <p>
-      Save the statement with the name of the author and the date as
-      <code>permission.txt</code> or <code>permission.pdf</code> and add it
-      to the record. Private details, such as e-mail addresses, can be
-      removed. If the authors agree to the converted data only, the second
-      half of the first sentence is omitted, and the raw data are
-      <a href="#no-copy">linked, not copied</a>. In the README, state who
-      agreed, to what, and when.
+      Save it as <code>permission.txt</code> or <code>permission.pdf</code> in
+      your folder (private details such as e-mail addresses can be removed),
+      and state in the README who agreed, to what, and when.
     </p>
 
-    <h3 id="no-copy">If the raw data may not be copied</h3>
-    <p>
-      All files go into the record. The only exception is a dataset whose
-      authors or licence allow converted data to be published but do not
-      allow the raw data to be copied. In that case the record contains
-      <code>sources.csv</code> in place of <code>original_data.zip</code>.
-      It lists every raw file with its download address:
-    </p>
-<pre><code>file,url,sha256,bytes
-acquisitions.csv,https://osf.io/download/abc12/,,</code></pre>
-    <p>
-      Leave the last two columns empty.
-      <code>tools/fetch_data.py</code> downloads the files into
-      <code>original_data/</code>; with <code>--update</code> it also fills
-      in the checksum and the size.
-    </p>
-
-    <h2 id="repository">The repository</h2>
-    <p>
-      The repository lists the studies of the database. For each study it
-      holds one file, <code>studies/authorYEAR_keyword/README.md</code>,
-      identical to the README in the record. The README names the DOI of the
-      record, and this is how the files of the study are found. The name
-      consists of the first author, the year of publication, and one word
-      for the task, in lower case, for example
-      <code>smith2020_gambles</code>. Propose the name in your issue; the
-      maintainers confirm it.
-    </p>
-    <p>
-      You add the README with a pull request, which GitHub creates for you
-      in the browser. Do not add data or scripts to the repository.
-    </p>
-    <p class="note">A worked example is in preparation.</p>
-
-    <h2 id="test">Reproduction test</h2>
-    <p>The test has two parts.</p>
-    <ol>
-      <li><strong>Raw and converted data agree (required).</strong> The test computes the same quantities once from the raw data and once from the converted data: the number of participants and trials, the number of rows of process data (events, fixations, or samples), the distribution of responses, and at least one process measure, for example the total dwell time per area. If response times are the only process data, the measure is the response time per condition. The raw side is computed directly from the raw files, not with code of the conversion script. The test fails if any of the quantities differ; where a raw file holds rounded values, means may be compared within the precision of that file.</li>
-      <li><strong>Comparison with the article (reported).</strong> The test computes one to three main results of the original article from the converted data, at least one of them a process result, and prints them next to the published values. Descriptive values are sufficient; statistical models need not be refitted. If the article reports a result only in a figure or as a model coefficient, compare the direction of the effect and say so in the README. Enter the values in the table in the README. A difference does not prevent acceptance, but it must be explained in the README; undocumented exclusions are a common reason. For an unpublished study, this part is omitted.</li>
-    </ol>
-
-    <h2 id="procedure">Procedure</h2>
-    <ol>
-      <li>
-        Create a folder for the study on your computer, with the raw files in <code>original_data/</code>. Take the README from the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a>.
-<pre><code>smith2020_gambles/
-├── README.md
-├── original_data/         raw files
-├── processed_data/        study.json, written by your script
-├── preprocess_data.py     conversion script (or .R)
-└── test_reproduction.py   reproduction test (or .R)</code></pre>
-      </li>
-      <li>Read the <a href="standard.html#rules">conversion rules</a>. Write the conversion script and the reproduction test, and fill in the README.</li>
-      <li>On <a href="https://zenodo.org/">Zenodo</a>, create a new upload and click "Get a DOI now!". Enter the DOI in the README.</li>
-      <li>
-        Recommended: check the folder before you upload. <a href="https://github.com/michaelschulte/OpenTrace/archive/refs/heads/main.zip">Download the repository</a> as a ZIP file and run the checking tool. It validates <code>study.json</code> against the schema and writes the files for the record into <code>upload/</code>. It requires Python and the package <code>jsonschema</code>.
-<pre><code>python3 tools/check_study.py path/to/smith2020_gambles --pack</code></pre>
-        Without the tool, compress <code>original_data/</code> and <code>processed_data/</code> to ZIP files yourself.
-      </li>
-      <li>Upload the files to the Zenodo draft, fill in the <a href="#metadata">description</a>, and publish the record. Then open the menu on the page of the record, choose "Submit to community", and select Trace-101.</li>
-      <li>Add the README to the repository. On GitHub, open the <a href="https://github.com/michaelschulte/OpenTrace/new/main/studies">studies folder</a>, enter <code>smith2020_gambles/README.md</code> as the file name, paste the text of your README, and click "Propose new file". GitHub then opens a pull request. Enter the number of your claim or issue in it.</li>
-    </ol>
-
-    <h2 id="review">Review</h2>
-    <ol>
-      <li>An automatic check starts with the pull request. It reads the DOI from the README, checks that the record contains the required files, and validates <code>study.json</code> against the schema. The result appears in the pull request.</li>
-      <li>A maintainer downloads the record, runs the conversion script and the reproduction test, and reads the README.</li>
-      <li>Comments are made on the pull request.</li>
-      <li>When both checks pass, the maintainer accepts the record into the Trace-101 community, merges the pull request, and closes your issue with the label "included". The dataset is then shown as included in the <a href="datasets.html">list</a>, and you on the <a href="contributors.html">contributors page</a>.</li>
-    </ol>
-    <h3 id="acceptance">Acceptance</h3>
-    <p>
-      The maintainers decide whether a dataset becomes part of the database.
-      A dataset can be declined if
-    </p>
+    <h3 id="large">Special cases</h3>
     <ul>
-      <li>it is outside the <a href="index.html#scope">scope</a>, or the shared files contain no process data for single trials (response times count as process data);</li>
-      <li>it is too small to be useful, for example a pilot study with very few participants or trials;</li>
-      <li>the data are of insufficient quality, for example because the recording is incomplete or essential information about the task or the displays cannot be recovered;</li>
+      <li><strong>More than 50&nbsp;GB</strong>: a Zenodo record holds up to 50&nbsp;GB. Mention larger data in your issue.</li>
+      <li><strong>Raw data that may not be copied</strong>: if the converted data may be published but the raw data may not be copied, the record contains <code>sources.csv</code> in place of <code>original_data.zip</code>, listing every raw file with its download address (<code>file,url,sha256,bytes</code>; leave the last two empty). <code>python3 tools/fetch_data.py --update</code> downloads the files and fills in checksum and size.</li>
+      <li><strong>Several experiments</strong>: convert those with process data and list the others in the README under "Not converted".</li>
+      <li><strong>A variable the standard does not cover</strong>: describe it in your issue; until it is covered, it goes into <code>source</code> (the <code>source.</code> columns of the converter).</li>
+    </ul>
+
+    <h3 id="acceptance">Acceptance</h3>
+    <p>The maintainers decide whether a dataset becomes part of the database. A dataset can be declined if</p>
+    <ul>
+      <li>it is outside the <a href="index.html#scope">scope</a>, or the files contain no process data for single trials (response times count);</li>
+      <li>it is too small to be useful;</li>
+      <li>the data are of insufficient quality, for example the recording is incomplete or essential information about the task or the displays cannot be recovered;</li>
       <li>the submission contains more errors than can reasonably be corrected in review;</li>
       <li>the right to share the data is not documented.</li>
     </ul>
     <p>
-      If you are unsure whether a dataset qualifies, ask in your issue
-      before you begin. A declined dataset is not included in the database
-      and does not count towards co-authorship. The Zenodo record remains
-      yours.
+      A declined dataset is not included and does not count towards
+      co-authorship. The Zenodo record remains yours. The maintainers
+      regularly copy all records to a common archive, from which the
+      database release is built.
     </p>
 
-    <h3 id="corrections">Corrections</h3>
-    <p>
-      The files of a published record cannot be changed. To correct
-      something, create a new version of the record on Zenodo ("New
-      version"). The new version has a new DOI. Enter it in the README, in
-      the record and in the pull request, and the automatic check runs
-      again. Earlier versions remain on Zenodo.
-    </p>
-    <p>
-      The maintainers regularly copy the files of all records to a common
-      archive, from which the database release is built.
-    </p>
-
-    <h2 id="checklist">Checklist</h2>
+    <h2 id="checklist">Checklist before the pull request</h2>
     <ul class="checklist">
-      <li>The README follows the template, contains no open entries, and names the DOI of the record.</li>
-      <li>The record contains the README, the raw data, the converted data, the conversion script, and the reproduction test.</li>
-      <li>The description of the record follows the table above.</li>
+      <li>The README follows the template, has no <code>TODO</code> left, and names the DOI of the record.</li>
+      <li>The record contains the README, the raw data, the converted data, the conversion script (and the converter, if used), and the reproduction test.</li>
+      <li>The description of the record follows the <a href="#metadata">table</a>.</li>
       <li>The record is published and submitted to the Trace-101 community.</li>
-      <li><code>study.json</code> validates against the schema.</li>
+      <li><code>tools/check_study.py</code> reports no problems.</li>
       <li>The reproduction test passes: raw and converted data agree.</li>
       <li>The README compares the results with the article and explains deviations.</li>
       <li>Participant IDs are pseudonymised, and the data contain no identifying information.</li>
-      <li>If the data were collected by others: their licence allows it, or the record contains the written agreement of the authors.</li>
+      <li>If others collected part of the data: the record contains their written agreement.</li>
     </ul>
 
     <h2 id="licence">Licence</h2>
@@ -287,9 +508,6 @@ acquisitions.csv,https://osf.io/download/abc12/,,</code></pre>
       Scripts are published under the MIT License. Analyses based on the
       combined Trace-101 database may not be published before the database
       article is released. Contributors remain free to use their own data.
-      Data collected by others can be included only if their licence allows
-      it or the authors have agreed (see
-      <a href="datasets.html#licences">licences</a>).
     </p>
 
   </main>
@@ -305,6 +523,26 @@ acquisitions.csv,https://osf.io/download/abc12/,,</code></pre>
       </p>
     </div>
   </footer>
+
+  <script>
+    // A copy button on each prompt.
+    document.querySelectorAll('pre.copyable').forEach(function (pre) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'copy-button';
+      button.textContent = 'Copy';
+      button.addEventListener('click', function () {
+        navigator.clipboard.writeText(pre.querySelector('code').textContent).then(function () {
+          button.textContent = 'Copied';
+          setTimeout(function () { button.textContent = 'Copy'; }, 1500);
+        });
+      });
+      pre.appendChild(button);
+    });
+    // Open the option named in the address (#convert-r, #convert-llm).
+    var target = location.hash && document.querySelector('details' + location.hash);
+    if (target) target.open = true;
+  </script>
 
 </body>
 </html>

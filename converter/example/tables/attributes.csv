@@ -1,0 +1,3 @@
+attribute_id,role,unit,higher_is_better,observability
+outcome,outcome,points,true,displayed
+probability,probability,probability,NA,displayed

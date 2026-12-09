@@ -1,0 +1,716 @@
+{
+ "schema_version": "0.4.1",
+ "study_info": {
+  "study_id": "example2026_gambles",
+  "title": "A fictional Mouselab study (example for the Trace-101 converter)",
+  "citation": "Example, A. (2026). A fictional Mouselab study. Not a real study.",
+  "description": "Participants chose between two gambles whose outcomes and probabilities were hidden in boxes that opened on mouse-over.",
+  "task_domain": "risky_choice",
+  "task_structure": "grid",
+  "methods": [
+   "information_board",
+   "response_time"
+  ],
+  "source_tool": "MouselabWEB",
+  "n_participants": 3,
+  "n_trials": 6,
+  "license": "CC-BY-NC-SA-4.0",
+  "source_license": null,
+  "data_url": null,
+  "sharing_status": "private_archived",
+  "ethics_statement": null,
+  "timing": "timestamped",
+  "time_zero": "onset of the board",
+  "time_zero_basis": "documented",
+  "acquisition": {
+   "granularity": "visit",
+   "information_board": {
+    "aoi_definition": "four boxes defined by MouselabWEB"
+   }
+  }
+ },
+ "layouts": [
+  {
+   "layout_id": "problem_1",
+   "options": [
+    {
+     "option_id": "a",
+     "label": "Gamble A",
+     "role": "gamble",
+     "description": "4000 with p = 0.8, otherwise 0",
+     "values": {
+      "outcome": 4000,
+      "probability": 0.8
+     }
+    },
+    {
+     "option_id": "b",
+     "label": "Gamble B",
+     "role": "gamble",
+     "description": "3000 with p = 1, otherwise 0",
+     "values": {
+      "outcome": 3000,
+      "probability": 1
+     }
+    }
+   ],
+   "attributes": [
+    {
+     "attribute_id": "outcome",
+     "role": "outcome",
+     "unit": "points",
+     "observability": "displayed",
+     "higher_is_better": true
+    },
+    {
+     "attribute_id": "probability",
+     "role": "probability",
+     "unit": "probability",
+     "observability": "displayed",
+     "higher_is_better": null
+    }
+   ],
+   "areas": [
+    {
+     "area_id": "a.outcome",
+     "label": "Ao",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "outcome",
+     "content": {
+      "value_numeric": 4000
+     },
+     "position": {
+      "row": 1,
+      "column": 1
+     }
+    },
+    {
+     "area_id": "a.probability",
+     "label": "Ap",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "probability",
+     "content": {
+      "value_numeric": 0.8
+     },
+     "position": {
+      "row": 2,
+      "column": 1
+     }
+    },
+    {
+     "area_id": "b.outcome",
+     "label": "Bo",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "outcome",
+     "content": {
+      "value_numeric": 3000
+     },
+     "position": {
+      "row": 1,
+      "column": 2
+     }
+    },
+    {
+     "area_id": "b.probability",
+     "label": "Bp",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "probability",
+     "content": {
+      "value_numeric": 1
+     },
+     "position": {
+      "row": 2,
+      "column": 2
+     }
+    }
+   ]
+  },
+  {
+   "layout_id": "problem_2",
+   "options": [
+    {
+     "option_id": "a",
+     "label": "Gamble A",
+     "role": "gamble",
+     "description": "3000 with p = 0.25, otherwise 0",
+     "values": {
+      "outcome": 3000,
+      "probability": 0.25
+     }
+    },
+    {
+     "option_id": "b",
+     "label": "Gamble B",
+     "role": "gamble",
+     "description": "4000 with p = 0.2, otherwise 0",
+     "values": {
+      "outcome": 4000,
+      "probability": 0.2
+     }
+    }
+   ],
+   "attributes": [
+    {
+     "attribute_id": "outcome",
+     "role": "outcome",
+     "unit": "points",
+     "observability": "displayed",
+     "higher_is_better": true
+    },
+    {
+     "attribute_id": "probability",
+     "role": "probability",
+     "unit": "probability",
+     "observability": "displayed",
+     "higher_is_better": null
+    }
+   ],
+   "areas": [
+    {
+     "area_id": "a.outcome",
+     "label": "Ao",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "outcome",
+     "content": {
+      "value_numeric": 3000
+     },
+     "position": {
+      "row": 1,
+      "column": 1
+     }
+    },
+    {
+     "area_id": "a.probability",
+     "label": "Ap",
+     "role": "cell",
+     "option_id": "a",
+     "attribute_id": "probability",
+     "content": {
+      "value_numeric": 0.25
+     },
+     "position": {
+      "row": 2,
+      "column": 1
+     }
+    },
+    {
+     "area_id": "b.outcome",
+     "label": "Bo",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "outcome",
+     "content": {
+      "value_numeric": 4000
+     },
+     "position": {
+      "row": 1,
+      "column": 2
+     }
+    },
+    {
+     "area_id": "b.probability",
+     "label": "Bp",
+     "role": "cell",
+     "option_id": "b",
+     "attribute_id": "probability",
+     "content": {
+      "value_numeric": 0.2
+     },
+     "position": {
+      "row": 2,
+      "column": 2
+     }
+    }
+   ]
+  }
+ ],
+ "participants": [
+  {
+   "participant_id": "P001",
+   "demography": {
+    "age_years": 23,
+    "gender": "female"
+   },
+   "is_excluded": false,
+   "source_participant_id": "101",
+   "sessions": [
+    {
+     "session_id": "S1",
+     "trials": [
+      {
+       "trial_id": "T001",
+       "source_trial_id": "1",
+       "trial_order": 1,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_2",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "2"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 520,
+         "duration_ms": 410,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1010,
+         "duration_ms": 380,
+         "area_id": "a.probability",
+         "aoi_label": "Ap",
+         "option_id": "a",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1600,
+         "duration_ms": 450,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 2180,
+         "duration_ms": 520,
+         "area_id": "b.probability",
+         "aoi_label": "Bp",
+         "option_id": "b",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 5,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 3020,
+         "duration_ms": 300,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 6,
+         "event_type": "choice",
+         "onset_ms": 8450,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": 8450,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      },
+      {
+       "trial_id": "T002",
+       "source_trial_id": "2",
+       "trial_order": 2,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_1",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "1"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 610,
+         "duration_ms": 350,
+         "area_id": "a.probability",
+         "aoi_label": "Ap",
+         "option_id": "a",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1050,
+         "duration_ms": 420,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1700,
+         "duration_ms": 390,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 2250,
+         "duration_ms": 610,
+         "area_id": "b.probability",
+         "aoi_label": "Bp",
+         "option_id": "b",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 5,
+         "event_type": "choice",
+         "onset_ms": 6120,
+         "option_id": "a",
+         "value_raw": "A"
+        }
+       ],
+       "choice": {
+        "option_id": "a",
+        "response": "A",
+        "response_type": "option",
+        "rt_ms": 6120,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "participant_id": "P002",
+   "demography": {
+    "age_years": 31,
+    "gender": "male"
+   },
+   "is_excluded": false,
+   "source_participant_id": "102",
+   "sessions": [
+    {
+     "session_id": "S1",
+     "trials": [
+      {
+       "trial_id": "T001",
+       "source_trial_id": "1",
+       "trial_order": 1,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_1",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "1"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 480,
+         "duration_ms": 520,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1150,
+         "duration_ms": 600,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1900,
+         "duration_ms": 440,
+         "area_id": "a.probability",
+         "aoi_label": "Ap",
+         "option_id": "a",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 2510,
+         "duration_ms": 700,
+         "area_id": "b.probability",
+         "aoi_label": "Bp",
+         "option_id": "b",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 5,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 3400,
+         "duration_ms": 380,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 6,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 3950,
+         "duration_ms": 410,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 7,
+         "event_type": "choice",
+         "onset_ms": 12030,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": 12030,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      },
+      {
+       "trial_id": "T002",
+       "source_trial_id": "2",
+       "trial_order": 2,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_2",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "2"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 700,
+         "duration_ms": 560,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 1380,
+         "duration_ms": 490,
+         "area_id": "b.probability",
+         "aoi_label": "Bp",
+         "option_id": "b",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 3,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 2010,
+         "duration_ms": 610,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 4,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 2770,
+         "duration_ms": 530,
+         "area_id": "a.probability",
+         "aoi_label": "Ap",
+         "option_id": "a",
+         "attribute_id": "probability"
+        },
+        {
+         "event_index": 5,
+         "event_type": "choice",
+         "onset_ms": 9870,
+         "option_id": "a",
+         "value_raw": "A"
+        }
+       ],
+       "choice": {
+        "option_id": "a",
+        "response": "A",
+        "response_type": "option",
+        "rt_ms": 9870,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "participant_id": "P003",
+   "demography": {
+    "age_years": 27,
+    "gender": "female"
+   },
+   "is_excluded": true,
+   "exclusion_reason": "failed the attention check",
+   "source_participant_id": "103",
+   "sessions": [
+    {
+     "session_id": "S1",
+     "trials": [
+      {
+       "trial_id": "T001",
+       "source_trial_id": "1",
+       "trial_order": 1,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_2",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "2"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 450,
+         "duration_ms": 260,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 820,
+         "duration_ms": 240,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 3,
+         "event_type": "choice",
+         "onset_ms": 4210,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": 4210,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      },
+      {
+       "trial_id": "T002",
+       "source_trial_id": "2",
+       "trial_order": 2,
+       "trial_order_basis": "presentation",
+       "is_invalid_trial": false,
+       "trace_completeness": "full",
+       "display": {
+        "layout_id": "problem_1",
+        "task": "choose the gamble you prefer",
+        "stimulus_id": "1"
+       },
+       "trace": [
+        {
+         "event_index": 1,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 500,
+         "duration_ms": 310,
+         "area_id": "b.outcome",
+         "aoi_label": "Bo",
+         "option_id": "b",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 2,
+         "event_type": "aoi_visit",
+         "source_method": "information_board",
+         "onset_ms": 900,
+         "duration_ms": 280,
+         "area_id": "a.outcome",
+         "aoi_label": "Ao",
+         "option_id": "a",
+         "attribute_id": "outcome"
+        },
+        {
+         "event_index": 3,
+         "event_type": "choice",
+         "onset_ms": 3980,
+         "option_id": "b",
+         "value_raw": "B"
+        }
+       ],
+       "choice": {
+        "option_id": "b",
+        "response": "B",
+        "response_type": "option",
+        "rt_ms": 3980,
+        "rt_definition": "click on a choice button",
+        "decode_provenance": "source"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

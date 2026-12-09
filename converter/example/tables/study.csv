@@ -1,0 +1,22 @@
+field,value
+study_id,example2026_gambles
+title,A fictional Mouselab study (example for the Trace-101 converter)
+citation,"Example, A. (2026). A fictional Mouselab study. Not a real study."
+description,Participants chose between two gambles whose outcomes and probabilities were hidden in boxes that opened on mouse-over.
+task_domain,risky_choice
+task_structure,grid
+methods,information_board; response_time
+source_tool,MouselabWEB
+license,CC-BY-NC-SA-4.0
+source_license,NA
+data_url,NA
+sharing_status,private_archived
+ethics_statement,NA
+timing,timestamped
+time_zero,onset of the board
+time_zero_basis,documented
+acquisition.granularity,visit
+acquisition.information_board.aoi_definition,four boxes defined by MouselabWEB
+trace_completeness,full
+rt_definition,click on a choice button
+task,choose the gamble you prefer

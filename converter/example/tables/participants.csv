@@ -1,0 +1,4 @@
+participant,age_years,gender,is_excluded,exclusion_reason
+101,23,female,false,
+102,31,male,false,
+103,27,female,true,failed the attention check

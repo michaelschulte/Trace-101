@@ -1,0 +1,9 @@
+display,area_id,label,role,option_id,attribute_id,value,row,column
+problem_1,a.outcome,Ao,cell,a,outcome,4000,1,1
+problem_1,a.probability,Ap,cell,a,probability,0.8,2,1
+problem_1,b.outcome,Bo,cell,b,outcome,3000,1,2
+problem_1,b.probability,Bp,cell,b,probability,1,2,2
+problem_2,a.outcome,Ao,cell,a,outcome,3000,1,1
+problem_2,a.probability,Ap,cell,a,probability,0.25,2,1
+problem_2,b.outcome,Bo,cell,b,outcome,4000,1,2
+problem_2,b.probability,Bp,cell,b,probability,0.2,2,2

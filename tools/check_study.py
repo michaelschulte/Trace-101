@@ -12,6 +12,7 @@ The folder contains
     processed_data/study.json   converted data
     preprocess_data.py          conversion script  (or .R)
     test_reproduction.py        reproduction test  (or .R)
+    csv_to_study.py             only if the conversion uses the Trace-101 converter (or .R)
 
 The tool checks the folder, validates study.json against the schema, and
 checks rules of the standard that the schema cannot express (for example
@@ -273,6 +274,9 @@ def pack(folder):
     upload.mkdir()
     for path in (folder / "README.md", script(folder, "preprocess_data"), script(folder, "test_reproduction")):
         shutil.copy2(path, upload / path.name)
+    for name in ("csv_to_study.py", "csv_to_study.R"):  # the Trace-101 converter, if the study uses it
+        if (folder / name).is_file():
+            shutil.copy2(folder / name, upload / name)
     for name in ("permission.txt", "permission.pdf"):  # written agreement of the original authors
         if (folder / name).is_file():
             shutil.copy2(folder / name, upload / name)
