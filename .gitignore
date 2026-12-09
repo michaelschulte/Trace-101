@@ -63,6 +63,3 @@ CLAUDE.md
 # Python bytecode
 __pycache__/
 *.pyc
-
-# Local working pages with contact details: never published (see index.html, local-links)
-site/shortlist.html

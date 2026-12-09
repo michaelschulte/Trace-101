@@ -219,13 +219,10 @@
         <a href="https://github.com/michaelschulte/OpenTrace">Source on GitHub</a> ·
         © 2026 Michael Schulte-Mecklenbeck and Dirk U. Wulff
       </p>
-      <p id="local-links" hidden><a href="shortlist.html">Shortlist (local)</a></p>
     </div>
   </footer>
 
   <script>
-    // Local working pages (git-ignored, never published): linked only when the site is opened from disk.
-    if (location.protocol === 'file:') document.getElementById('local-links').hidden = false;
     (function () {
       var box = document.querySelector('.countdown');
       var d = box.dataset.deadline.split('-');
