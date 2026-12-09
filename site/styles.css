@@ -170,20 +170,9 @@ th { font-weight: 600; border-bottom: 1px solid var(--text); }
 td:first-child, th:first-child { white-space: nowrap; }
 td.empty, td.empty:first-child { color: var(--muted); white-space: normal; font-weight: 400; }
 
-table.datasets td { padding-top: .7rem; padding-bottom: .7rem; }
-table.datasets td:first-child { white-space: normal; }
-table.datasets td:first-child a { text-decoration: none; }
-table.datasets td:first-child a:hover { text-decoration: underline; text-decoration-color: var(--link); text-decoration-thickness: 1.5px; }
-table.datasets td:nth-child(2) { width: 13rem; color: var(--muted); }
-table.datasets td:nth-child(3), table.datasets td:nth-child(4) { white-space: nowrap; color: var(--muted); }
 table.contributors td:nth-child(3) { white-space: normal; }
 tr[hidden] { display: none; }
 
-.filter { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem 1.5rem; margin: 1.75rem 0 1rem; font-size: var(--fs-small); }
-.filter label { display: flex; flex-direction: column; gap: .2rem; font-weight: 700; }
-.filter select { font: inherit; font-weight: 400; color: var(--text); background: #fff; border: 1px solid var(--text); border-radius: 0; padding: .3rem .4rem; }
-.filter label.check { flex-direction: row; align-items: center; gap: .4rem; font-weight: 400; margin-bottom: .3rem; }
-.filter .shown { margin: 0 0 .3rem auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ---------- code ---------- */
 
@@ -243,7 +232,6 @@ details > :not(summary):first-of-type { margin-top: .75rem; }
   background: #fff; color: var(--text); border: 1px solid var(--text); border-radius: 0; padding: .15rem .5rem; cursor: pointer;
 }
 
-.badge { display: inline-block; margin-left: .4rem; font-size: var(--fs-small); font-weight: 700; color: var(--link); white-space: nowrap; }
 
 /* ---------- checklist ---------- */
 

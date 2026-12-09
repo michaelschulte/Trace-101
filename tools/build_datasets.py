@@ -1,23 +1,17 @@
-"""Rebuild the generated parts of the website.
+"""Write the dataset and trial counts on the start page.
 
-Usage: python3 tools/build_datasets.py [path/to/final_include.csv]
+Usage: python3 tools/build_datasets.py
 
-Always: writes the dataset and trial counts on site/index.html (the totals and
-one line per method) from the study folders in studies/. A study counts once
-in the totals and once for each method in study_info.methods; its trials are
-study_info.n_trials, read from sample.json (run tools/crawl_zenodo.py first).
-
-With the screening list: also rebuilds the table on site/datasets.html.
+Writes the totals and one line per method on site/index.html from the study
+folders in studies/. A study counts once in the totals and once for each method
+in study_info.methods; its trials are study_info.n_trials, read from
+sample.json (run tools/crawl_zenodo.py first).
 """
-import csv, html, json, pathlib, re, sys
+import json, pathlib, re
 
 METHODS = [("eye_tracking", "Eye-tracking"), ("mouse_tracking", "Mouse-tracking"),
            ("information_board", "Information boards"), ("verbal_protocol", "Verbal protocols"),
            ("physiological", "Physiological measures"), ("response_time", "Response times")]
-TASKS = {"preferential": "Preferential choice", "judgment_estimation": "Judgment",
-         "social_strategic": "Social and strategic", "perceptual": "Perceptual",
-         "categorisation": "Categorisation", "memory": "Memory",
-         "linguistic": "Language", "other": "Other"}
 ORDER = [m for m, _ in METHODS]
 LABEL = dict(METHODS)
 
@@ -59,31 +53,3 @@ def write_counts():
 
 
 write_counts()
-if len(sys.argv) < 2:
-    sys.exit()
-
-rows = []
-for r in csv.DictReader(open(sys.argv[1], encoding="utf-8-sig")):
-    methods = sorted({m.strip() for m in r["screen_methods"].split(",")}, key=ORDER.index)
-    ready = r["licence_action"].startswith("ok")
-    rows.append((ORDER.index(methods[0]), not ready, r["title"].strip().lower(), r, methods, ready))
-rows.sort(key=lambda x: x[:3])
-
-out = []
-for _, _, _, r, methods, ready in rows:
-    out.append(
-        '          <tr data-method="%s" data-task="%s" data-licence="%s">'
-        '<td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-            " ".join(methods), r["decision_type"], "ready" if ready else "ask",
-            html.escape(r["url"]), html.escape(" ".join(r["title"].split())),
-            ", ".join(LABEL[m] for m in methods).capitalize(),
-            TASKS[r["decision_type"]], "Compatible" if ready else "Ask authors"))
-
-page = SITE / "datasets.html"
-text = page.read_text(encoding="utf-8")
-text, n = re.subn(r"(<!-- datasets:start -->).*?(\s*<!-- datasets:end -->)",
-                  lambda m: m.group(1) + "\n" + "\n".join(out) + m.group(2), text, flags=re.S)
-assert n == 1, "markers not found"
-text = re.sub(r'(<span id="shown">)\d+', r"\g<1>%d" % len(rows), text)
-page.write_text(text, encoding="utf-8")
-print(len(rows), "rows written")
