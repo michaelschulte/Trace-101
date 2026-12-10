@@ -15,3 +15,4 @@ studies/*/sample.json   export-ignore
 tools/build_datasets.py export-ignore
 tools/crawl_zenodo.py   export-ignore
 tools/fetch_data.py     export-ignore
+outreach                export-ignore

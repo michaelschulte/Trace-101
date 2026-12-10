@@ -1,0 +1,1001 @@
+priority,connection_type,name,email,other_emails,institution,signed_by,salutation,opening,partner,work,request,sender,subject,body,check,connection,request_type
+high,direct,Ralph Hertwig,,,Max Planck Society,Dirk U. Wulff,"Dear Ralph,",I hope you are well. ,Michael Schulte-Mecklenbeck,your papers “Prospect theory reflects selective allocation of attention” (2018) and “A meta-analytic review of two modes of learning and the description-experience gap” (2018),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Ralph,
+
+I hope you are well. Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Prospect theory reflects selective allocation of attention” (2018) and “A meta-analytic review of two modes of learning and the description-experience gap” (2018). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address; already converted: studies/pachur2018_gambles (adapt the request),"Michael (7, last 2024); Dirk (22, last 2026)",data not public: ask them to share and contribute the dataset
+high,direct,Thorsten Pachur,pachur@mpib-berlin.mpg.de,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Thorsten,",I hope you are well. ,Dirk Wulff,your papers “Nonlinear probability weighting can reflect attentional biases in sequential sampling” (2022) and “Prospect theory reflects selective allocation of attention” (2018),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Thorsten,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Nonlinear probability weighting can reflect attentional biases in sequential sampling” (2022) and “Prospect theory reflects selective allocation of attention” (2018). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",already converted: studies/pachur2018_gambles (adapt the request),"Michael (6, last 2019); Dirk (1, last 2016)",data not public: ask them to share and contribute the dataset
+high,direct,Frank Renkewitz,,,University of Erfurt,Michael Schulte-Mecklenbeck,"Dear Frank,",I hope you are well. ,Dirk Wulff,your paper “Memory indexing: A novel method for tracing memory processes in complex cognitive tasks” (2012),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Frank,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Memory indexing: A novel method for tracing memory processes in complex cognitive tasks” (2012). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Michael (5, last 2020)",no public data found: ask whether the data still exist and can be contributed
+high,direct,Mikhail S. Spektor,mikhail@spektor.ch,,University of Freiburg,Dirk U. Wulff,"Dear Mikhail,",I hope you are well. ,Michael Schulte-Mecklenbeck,your work “The repulsion effect in preferential choice and its relation to perceptual choice” (2022) and “Value-based attentional capture affects multi-alternative decision making” (2018),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Mikhail,
+
+I hope you are well. Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “The repulsion effect in preferential choice and its relation to perceptual choice” (2022) and “Value-based attentional capture affects multi-alternative decision making” (2018). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Dirk (4, last 2025)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,direct,Eric J. Johnson,,,University of Pennsylvania,Michael Schulte-Mecklenbeck,"Dear Eric,",I hope you are well. ,Dirk Wulff,"your papers “Search predicts and changes patience in intertemporal choice” (2017) and “Process models deserve process data: Comment on Brandstätter, Gigerenzer, and Hertwig (2006)” (2008)","We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Eric,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Search predicts and changes patience in intertemporal choice” (2017) and “Process models deserve process data: Comment on Brandstätter, Gigerenzer, and Hertwig (2006)” (2008). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address; already converted: studies/johnson2008_gambles (adapt the request),"Michael (2, last 2008); Dirk (1, last 2026)",no public data found: ask whether the data still exist and can be contributed
+high,direct,Susann Fiedler,fiedler@coll.mpg.de,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Susann,",I hope you are well. ,Dirk Wulff,your work “Understanding cognitive and affective mechanisms in social psychology through eye-tracking” (2019) and “What drives the (un)empathic bystander to intervene? Insights from eye-tracking” (2019),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Susann,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “Understanding cognitive and affective mechanisms in social psychology through eye-tracking” (2019) and “What drives the (un)empathic bystander to intervene? Insights from eye-tracking” (2019). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Michael (3, last 2020)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,direct,Bernd Figner,bernd.figner@ru.nl,,,Michael Schulte-Mecklenbeck,"Dear Bernd,",I hope you are well. ,Dirk Wulff,your OSF project “Ambiguity preferences in intertemporal and risky choice: A large-scale study using drift-d” (2025),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Bernd,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Ambiguity preferences in intertemporal and risky choice: A large-scale study using drift-d” (2025). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",name match: check that this is the right person,"Michael (2, last 2017) · name match",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,direct,Kevin E. Tiede,kevin.tiede@uni-konstanz.de,,,Dirk U. Wulff,"Dear Kevin,",I hope you are well. ,Michael Schulte-Mecklenbeck,"your OSF project “Numeracy, numeric attention, and number use in judgment and choice” (2021)","The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Kevin,
+
+I hope you are well. Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Numeracy, numeric attention, and number use in judgment and choice” (2021). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Dirk (2, last 2026)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+medium,direct,Pascal J. Kieslich,kieslich@psychologie.uni-mannheim.de,,University of Mannheim,Michael Schulte-Mecklenbeck,"Dear Pascal,",I hope you are well. ,Dirk Wulff,your paper “Cognitive conflict in social dilemmas: An analysis of response dynamics” (2014),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Pascal,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Cognitive conflict in social dilemmas: An analysis of response dynamics” (2014). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Michael (14, last 2026); Dirk (11, last 2026)","data are public: invite them to convert their own dataset, or to check ours"
+medium,direct,Joseph G. Johnson,johnsojg@muohio.edu,,Miami University,Michael Schulte-Mecklenbeck,"Dear Joseph,",I hope you are well. ,Dirk Wulff,your papers “The response dynamics of preferential choice” (2013) and “Applying the<i>decision moving window</i>to risky choice: Comparison of eye-tracking and m” (2011),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Joseph,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “The response dynamics of preferential choice” (2013) and “Applying the<i>decision moving window</i>to risky choice: Comparison of eye-tracking and m” (2011). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Michael (6, last 2019)","data are public: invite them to convert their own dataset, or to check ours"
+medium,direct,Nicolette J. Sullivan,nsulliva@caltech.edu,,Duke University,Michael Schulte-Mecklenbeck,"Dear Nicolette,",I hope you are well. ,Dirk Wulff,your papers “Amount and time exert independent influences on intertemporal choice” (2019) and “Dietary Self-Control Is Related to the Speed With Which Attributes of Healthfulness and Tastiness Are Processed” (2014),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Nicolette,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Amount and time exert independent influences on intertemporal choice” (2019) and “Dietary Self-Control Is Related to the Speed With Which Attributes of Healthfulness and Tastiness Are Processed” (2014). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Michael (4, last 2017)","data are public: invite them to convert their own dataset, or to check ours"
+medium,direct,Ulf J.J. Hahnel,,,,Michael Schulte-Mecklenbeck,"Dear Ulf,",I hope you are well. ,Dirk Wulff,your OSF project “Divergent effects of economic and behavioural climate policy coupling at the individual an” (2026),Thank you for sharing the data openly on OSF. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Ulf,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Divergent effects of economic and behavioural climate policy coupling at the individual an” (2026). Thank you for sharing the data openly on OSF. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Michael (4, last 2026)",data on OSF with a compatible licence: invite them to convert it
+medium,direct,Daniel G. Goldstein,,,London Business School,Michael Schulte-Mecklenbeck,"Dear Daniel,",I hope you are well. ,Dirk Wulff,your paper “Asymmetric Discounting in Intertemporal Choice” (2007),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Daniel,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Asymmetric Discounting in Intertemporal Choice” (2007). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Michael (3, last 2017)",no public data found: ask whether the data still exist and can be contributed
+medium,direct,Oswald Huber,,,University of Salzburg,Michael Schulte-Mecklenbeck,"Dear Oswald,",I hope you are well. ,Dirk Wulff,your papers “Active information search and complete information presentation in naturalistic risky decision tasks” (1997) and “Active information search and complete information presentation in naturalistic risky decision tasks” (1997),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Oswald,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Active information search and complete information presentation in naturalistic risky decision tasks” (1997) and “Active information search and complete information presentation in naturalistic risky decision tasks” (1997). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address; name match: check that this is the right person,"Michael (2, last 2019) · name match",no public data found: ask whether the data still exist and can be contributed
+medium,direct,Rima-Maria Rahal,rmrahal@uvt.nl,rahal@coll.mpg.de,Tilburg University,Michael Schulte-Mecklenbeck,"Dear Rima-Maria,",I hope you are well. ,Dirk Wulff,your papers “Cognitive processes of ingroup favoritism across 20 countries: An eye-tracking investigati” (2025) and “Understanding cognitive and affective mechanisms in social psychology through eye-tracking” (2019),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Rima-Maria,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Cognitive processes of ingroup favoritism across 20 countries: An eye-tracking investigati” (2025) and “Understanding cognitive and affective mechanisms in social psychology through eye-tracking” (2019). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Michael (2, last 2024)","data are public: invite them to convert their own dataset, or to check ours"
+medium,direct,Ben Rhodri Newell,,,UNSW Sydney,Dirk U. Wulff,"Dear Ben,",I hope you are well. ,Michael Schulte-Mecklenbeck,"your papers “Insight and strategy in multiple-cue learning” (2006) and “Take the best or look at the rest? Factors influencing ""one-reason"" decision making” (2003)","We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Ben,
+
+I hope you are well. Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Insight and strategy in multiple-cue learning” (2006) and “Take the best or look at the rest? Factors influencing ""one-reason"" decision making” (2003). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Dirk (1, last 2024)",no public data found: ask whether the data still exist and can be contributed
+medium,direct,Rabia Ibrahim Kodapanakkal,,,,Michael Schulte-Mecklenbeck,"Dear Rabia,",I hope you are well. ,Dirk Wulff,your OSF project “Privacy of self vs others”,"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Rabia,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Privacy of self vs others”. The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address; name match: check that this is the right person,"Michael (1, last 2018) · name match",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+medium,direct,Rob Ranyard,,,University of Greater Manchester,Michael Schulte-Mecklenbeck,"Dear Rob,",I hope you are well. ,Dirk Wulff,your papers “A conversation‐based process tracing method for use with naturalistic decisions: An evaluation study” (2000) and “Evaluating and budgeting with instalment credit: An interview study” (1995),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Rob,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “A conversation‐based process tracing method for use with naturalistic decisions: An evaluation study” (2000) and “Evaluating and budgeting with instalment credit: An interview study” (1995). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Michael (1, last 2011)",no public data found: ask whether the data still exist and can be contributed
+medium,direct,Sebastian Gluth,sebastian.gluth@unibas.ch,sebastian.gluth@uni-hamburg.de,University of Basel,Dirk U. Wulff,"Dear Sebastian,",I hope you are well. ,Michael Schulte-Mecklenbeck,your work “The influence of visual attention on memory-based preferential choice” (2021) and “Value-based attention but not divisive normalization influences decisions with multiple al” (2020),Thank you for sharing the data openly on OSF. Would you convert them to the Trace-101 format yourself and add them to the database?,Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Sebastian,
+
+I hope you are well. Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “The influence of visual attention on memory-based preferential choice” (2021) and “Value-based attention but not divisive normalization influences decisions with multiple al” (2020). Thank you for sharing the data openly on OSF. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,"Dirk (1, last 2021)",data on OSF with a compatible licence: invite them to convert it
+medium,direct,Stefan Scherbaum,,,Technische Universität Dresden,Michael Schulte-Mecklenbeck,"Dear Stefan,",I hope you are well. ,Dirk Wulff,your paper “How decisions emerge: Action dynamics in intertemporal decision making” (2013),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Stefan,
+
+I hope you are well. Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “How decisions emerge: Action dynamics in intertemporal decision making” (2013). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,"Michael (1, last 2019)","data are public: invite them to convert their own dataset, or to check ours"
+high,team,Thomas L. Griffiths,,,Princeton University,Dirk U. Wulff,"Dear Thomas,",,Michael Schulte-Mecklenbeck,your papers “Identifying resource-rational heuristics for risky choice” (2024) and “Fixation patterns in simple choice reflect optimal information sampling” (2021),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Thomas,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Identifying resource-rational heuristics for risky choice” (2024) and “Fixation patterns in simple choice reflect optimal information sampling” (2021). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,many-lab paper with Dirk (4),no public data found: ask whether the data still exist and can be contributed
+high,team,Robert C. Wilson,rwilson337@gatech.edu,,Georgia Institute of Technology,Dirk U. Wulff,"Dear Robert,",,Michael Schulte-Mecklenbeck,your papers “Think-Aloud Reshapes Automated Cognitive Model Discovery Beyond Behavior” (2026) and “Rethinking think-aloud in the age of language models: Verbally reported thoughts are predi” (2025),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Robert,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Think-Aloud Reshapes Automated Cognitive Model Discovery Beyond Behavior” (2026) and “Rethinking think-aloud in the age of language models: Verbally reported thoughts are predi” (2025). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,many-lab paper with Dirk (3),no public data found: ask whether the data still exist and can be contributed
+high,team,Frederick Callaway,fredcallaway@princeton.edu,,Princeton University,Dirk U. Wulff,"Dear Frederick,",,Michael Schulte-Mecklenbeck,your papers “Identifying resource-rational heuristics for risky choice” (2024) and “Fixation patterns in simple choice reflect optimal information sampling” (2021),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Frederick,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Identifying resource-rational heuristics for risky choice” (2024) and “Fixation patterns in simple choice reflect optimal information sampling” (2021). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,many-lab paper with Dirk (1),no public data found: ask whether the data still exist and can be contributed
+medium,team,Akshay Kumar Jagadish,akshay.jagadish@princeton.edu,,Princeton University,Dirk U. Wulff,"Dear Akshay,",,Michael Schulte-Mecklenbeck,your paper “Think-Aloud Reshapes Automated Cognitive Model Discovery Beyond Behavior” (2026),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Akshay,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Think-Aloud Reshapes Automated Cognitive Model Discovery Beyond Behavior” (2026). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,many-lab paper with Dirk (4),no public data found: ask whether the data still exist and can be contributed
+medium,team,Huadong Xiong,,,,Dirk U. Wulff,"Dear Huadong,",,Michael Schulte-Mecklenbeck,your paper “Rethinking think-aloud in the age of language models: Verbally reported thoughts are predi” (2025),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Huadong,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Rethinking think-aloud in the age of language models: Verbally reported thoughts are predi” (2025). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",no address,many-lab paper with Dirk (4),data not public: ask them to share and contribute the dataset
+medium,team,Molly J. Crockett,mj.crockett@princeton.edu,,Princeton University,Dirk U. Wulff,"Dear Molly,",,Michael Schulte-Mecklenbeck,your paper “Introspective access to value-based multi-attribute choice processes” (2025),Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?,Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Molly,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Introspective access to value-based multi-attribute choice processes” (2025). Thank you for making the data publicly available. Would you convert them to the Trace-101 format yourself and add them to the database?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+",,many-lab paper with Dirk (1),"data are public: invite them to convert their own dataset, or to check ours"
+high,via,Jörg Rieskamp,,,University of Basel,Michael Schulte-Mecklenbeck,"Dear Dr. Rieskamp,",,Dirk Wulff,your papers “Value-based attentional capture affects multi-alternative decision making” (2018) and “Inferences under time pressure: How opportunity costs affect strategy selection” (2008),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Rieskamp,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Value-based attentional capture affects multi-alternative decision making” (2018) and “Inferences under time pressure: How opportunity costs affect strategy selection” (2008). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Ralph Hertwig (16 joint, knows Michael and Dirk); via Rui Mata (12 joint, knows Dirk); via Thorsten Pachur (7 joint, knows Michael and Dirk) +15 more",data not public: ask them to share and contribute the dataset
+high,via,Christoph Kogler,c.kogler@tilburguniversity.edu,,,Michael Schulte-Mecklenbeck,"Dear Dr. Kogler,",,Dirk Wulff,your OSF project “Information processing in tax decisions: A MouselabWEB study on the deterrence model of income tax evasion” (2022),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Kogler,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Information processing in tax decisions: A MouselabWEB study on the deterrence model of income tax evasion” (2022). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Anton Kühberger (5 joint, knows Michael and Dirk); via Marcel Zeelenberg (15 joint, knows Michael); via Rabia I. Kodapanakkal (6 joint, knows Michael) +4 more",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Andreas Glöckner,andreas.gloeckner@uni-koeln.de,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Dr. Glöckner,",,Dirk Wulff,your papers “Social Value Orientation and information search in social dilemmas: An eye-tracking analysis” (2013) and “Focusing on what you own: Biased information uptake due to ownership” (2012),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Glöckner,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Social Value Orientation and information search in social dilemmas: An eye-tracking analysis” (2013) and “Focusing on what you own: Biased information uptake due to ownership” (2012). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Susann Fiedler (23 joint, knows Michael); via Felix Henninger (2 joint, knows Michael and Dirk); via Cilia L. M. Witteman (8 joint, knows Michael) +4 more",data not public: ask them to share and contribute the dataset
+high,via,Arndt Bröder,broeder@uni-mannheim.de,,University of Bonn,Michael Schulte-Mecklenbeck,"Dear Dr. Bröder,",,Dirk Wulff,"your work “Salience Effects in Information Acquisition: No evidence for a top-down coherence influence” (2021) and “Assessing the empirical validity of the ""Take-the-best"" heuristic as a model of human probabilistic inference” (2000)","The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Bröder,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “Salience Effects in Information Acquisition: No evidence for a top-down coherence influence” (2021) and “Assessing the empirical validity of the ""Take-the-best"" heuristic as a model of human probabilistic inference” (2000). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Pascal J. Kieslich (2 joint, knows Michael and Dirk); via Thorsten Pachur (3 joint, knows Michael and Dirk); via Ben Rhodri Newell (5 joint, knows Dirk) +3 more",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Benjamin E. Hilbig,,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Dr. Hilbig,",,Dirk Wulff,your work “Cognitive conflict in social dilemmas: An analysis of response dynamics” (2014) and “Processing differences between descriptions and experience - a comparative analysis using eye-tracking and physiological measures” (2012),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Hilbig,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “Cognitive conflict in social dilemmas: An analysis of response dynamics” (2014) and “Processing differences between descriptions and experience - a comparative analysis using eye-tracking and physiological measures” (2012). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Pascal J. Kieslich (6 joint, knows Michael and Dirk); via Felix Henninger (7 joint, knows Michael and Dirk); via Susann Fiedler (3 joint, knows Michael) +1 more",data not public: ask them to share and contribute the dataset
+high,via,Eduard Brandstätter,,,Johannes Kepler University of Linz,Michael Schulte-Mecklenbeck,"Dear Dr. Brandstätter,",,Dirk Wulff,your papers “Attention in risky choice” (2014) and “Testing process predictions of models of risky choice: a quantitative model comparison approach” (2013),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Brandstätter,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Attention in risky choice” (2014) and “Testing process predictions of models of risky choice: a quantitative model comparison approach” (2013). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Ralph Hertwig (8 joint, knows Michael and Dirk); via Anton Kühberger (3 joint, knows Michael and Dirk); via Thorsten Pachur (2 joint, knows Michael and Dirk)",no public data found: ask whether the data still exist and can be contributed
+high,via,Giorgio Coricelli,giorgio.coricelli@usc.edu,,University of Southern California,Dirk U. Wulff,"Dear Dr. Coricelli,",,Michael Schulte-Mecklenbeck,your paper “Strategic sophistication and attention in games: An eye-tracking study” (2015),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Coricelli,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Strategic sophistication and attention in games: An eye-tracking study” (2015). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Stefano Palminteri (7 joint, knows Dirk); via Sophie Bavard (3 joint, knows Dirk); via Alan Gerard Sanfey (1 joint, knows Michael)",data not public: ask them to share and contribute the dataset
+high,via,Garvin Brod,,,,Michael Schulte-Mecklenbeck,"Dear Dr. Brod,",,Dirk Wulff,your OSF project “Tackling scientific misconceptions: the element of surprise” (2021),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Brod,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Tackling scientific misconceptions: the element of surprise” (2021). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Amy C. Orben (4 joint, knows Michael); via Benjamin Gagl (4 joint, knows Michael)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Scott A. Huettel,scott.huettel@duke.edu,,Duke University,Michael Schulte-Mecklenbeck,"Dear Dr. Huettel,",,Dirk Wulff,your papers “Amount and time exert independent influences on intertemporal choice” (2019) and “An overall probability of winning heuristic for complex risky decisions: Choice and eye fixation evidence” (2014),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Huettel,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Amount and time exert independent influences on intertemporal choice” (2019) and “An overall probability of winning heuristic for complex risky decisions: Choice and eye fixation evidence” (2014). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Nicolette J. Sullivan (6 joint, knows Michael); via Eric J. Johnson (2 joint, knows Michael and Dirk); via Alan Gerard Sanfey (1 joint, knows Michael)",data not public: ask them to share and contribute the dataset
+high,via,John W. Payne,,,Duke University,Michael Schulte-Mecklenbeck,"Dear Dr. Payne,",,Dirk Wulff,your papers “An overall probability of winning heuristic for complex risky decisions: Choice and eye fixation evidence” (2014) and “How People Respond to Contingent Valuation Questions: A Verbal Protocol Analysis of Willingness to Pay for an Environmental Regulation” (1994),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Payne,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “An overall probability of winning heuristic for complex risky decisions: Choice and eye fixation evidence” (2014) and “How People Respond to Contingent Valuation Questions: A Verbal Protocol Analysis of Willingness to Pay for an Environmental Regulation” (1994). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Eric J. Johnson (34 joint, knows Michael and Dirk); via Daniel G. Goldstein (2 joint, knows Michael)",data not public: ask them to share and contribute the dataset
+high,via,Veronika Zilker,,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Dr. Zilker,",,Dirk Wulff,your paper “Nonlinear probability weighting can reflect attentional biases in sequential sampling” (2022),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Zilker,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Nonlinear probability weighting can reflect attentional biases in sequential sampling” (2022). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Thorsten Pachur (10 joint, knows Michael and Dirk); via Ralph Hertwig (2 joint, knows Michael and Dirk)",data not public: ask them to share and contribute the dataset
+high,via,Ana M. Franco‐Watkins,afrancowatkins@auburn.edu,,Auburn University,Michael Schulte-Mecklenbeck,"Dear Dr. Franco‐Watkins,",,Dirk Wulff,your papers “Now or Later? Attentional Processing and Intertemporal Choice” (2015) and “Applying the<i>decision moving window</i>to risky choice: Comparison of eye-tracking and m” (2011),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Franco‐Watkins,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Now or Later? Attentional Processing and Intertemporal Choice” (2015) and “Applying the<i>decision moving window</i>to risky choice: Comparison of eye-tracking and m” (2011). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Joseph G. Johnson (10 joint, knows Michael); via Timothy Joseph Pleskac (1 joint, knows Dirk)",data not public: ask them to share and contribute the dataset
+high,via,Amit Goldenberg,agoldenberg@hbs.edu,,,Dirk U. Wulff,"Dear Dr. Goldenberg,",,Michael Schulte-Mecklenbeck,your OSF project “The Crowd Emotion Amplification Effect” (2021),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Goldenberg,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “The Crowd Emotion Amplification Effect” (2021). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via David García (6 joint, knows Dirk)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Georg Jahn,,,Universität Greifswald,Michael Schulte-Mecklenbeck,"Dear Dr. Jahn,",,Dirk Wulff,your paper “Memory indexing: A novel method for tracing memory processes in complex cognitive tasks” (2012),"We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Jahn,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Memory indexing: A novel method for tracing memory processes in complex cognitive tasks” (2012). We could not find the data online. Do they still exist, and would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Frank Renkewitz (5 joint, knows Michael)",no public data found: ask whether the data still exist and can be contributed
+high,via,Peter Kvam,kvam.peter@gmail.com,pkvam@ufl.edu; kvam.4@osu.edu,,Dirk U. Wulff,"Dear Dr. Kvam,",,Michael Schulte-Mecklenbeck,your OSF projects “How to ask twenty questions and win: Machine learning tools for assessing preferences from” (2023) and “A distributional and dynamic theory of pricing and preference” (2020),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Kvam,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF projects “How to ask twenty questions and win: Machine learning tools for assessing preferences from” (2023) and “A distributional and dynamic theory of pricing and preference” (2020). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Timothy Joseph Pleskac (16 joint, knows Dirk)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Michael J. Frank,michael_frank@brown.edu,,Brown University,Michael Schulte-Mecklenbeck,"Dear Dr. Frank,",,Dirk Wulff,your paper “Eye tracking and pupillometry are indicators of dissociable latent decision processes” (2014),"As far as we can tell, only aggregate data have been published. Would you be willing to contribute the trial-level process data to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Frank,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your paper “Eye tracking and pupillometry are indicators of dissociable latent decision processes” (2014). As far as we can tell, only aggregate data have been published. Would you be willing to contribute the trial-level process data to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Alan Gerard Sanfey (3 joint, knows Michael); via Stefano Palminteri (1 joint, knows Dirk)",only aggregate data published: ask for the trial-level process data
+high,via,Amir Hosein Hadian Rasanan,amir.h.hadian@gmail.com,,,Michael Schulte-Mecklenbeck,"Dear Dr. Rasanan,",,Dirk Wulff,your OSF project “The Projected Spherical Diffusion Model: An Evidence Accumulation Theory for Estimation” (2026),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Rasanan,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “The Projected Spherical Diffusion Model: An Evidence Accumulation Theory for Estimation” (2026). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Ulf J.J. Hahnel (1 joint, knows Michael); via Stefano Palminteri (1 joint, knows Dirk); via Sebastian Gluth (1 joint, knows Dirk)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Antonio Rangel,arangel@caltech.edu,rangel@hss.caltech.edu,California Institute of Technology,Michael Schulte-Mecklenbeck,"Dear Dr. Rangel,",,Dirk Wulff,your papers “Peripheral Visual Information Halves Attentional Choice Biases” (2023) and “Fixation patterns in simple choice reflect optimal information sampling” (2021),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Rangel,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Peripheral Visual Information Halves Attentional Choice Biases” (2023) and “Fixation patterns in simple choice reflect optimal information sampling” (2021). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Nicolette J. Sullivan (3 joint, knows Michael)",data not public: ask them to share and contribute the dataset
+high,via,Arkady Zgonnikov,a.zgonnikov@tudelft.nl,,,Michael Schulte-Mecklenbeck,"Dear Dr. Zgonnikov,",,Dirk Wulff,your OSF project “Beyond reach: Do symmetric changes in motor costs affect decision making?” (2019),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Zgonnikov,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Beyond reach: Do symmetric changes in motor costs affect decision making?” (2019). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Stefan Scherbaum (2 joint, knows Michael); via Martin Schoemann (1 joint, knows Michael)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Colin F. Camerer,camerer@hss.caltech.edu,,California Institute of Technology,Michael Schulte-Mecklenbeck,"Dear Dr. Camerer,",,Dirk Wulff,your papers “Imperfect Choice or Imperfect Attention? Understanding Strategic Thinking in Private Information Games” (2014) and “The Attentional Drift-Diffusion Model Extends to Simple Purchasing Decisions” (2012),"As far as we can tell, only aggregate data have been published. Would you be willing to contribute the trial-level process data to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Camerer,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Imperfect Choice or Imperfect Attention? Understanding Strategic Thinking in Private Information Games” (2014) and “The Attentional Drift-Diffusion Model Extends to Simple Purchasing Decisions” (2012). As far as we can tell, only aggregate data have been published. Would you be willing to contribute the trial-level process data to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Eric J. Johnson (3 joint, knows Michael and Dirk)",only aggregate data published: ask for the trial-level process data
+high,via,Darrell A. Worthy,,,,Dirk U. Wulff,"Dear Dr. Worthy,",,Michael Schulte-Mecklenbeck,your OSF project “Hawthorne Effects in EyeTracking” (2026),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Dirk U. Wulff,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Worthy,
+
+Michael Schulte-Mecklenbeck and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Hawthorne Effects in EyeTracking” (2026). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Dirk U. Wulff
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Rui Mata (1 joint, knows Dirk); via Thorsten Pachur (2 joint, knows Michael and Dirk)",data on OSF without a licence that allows reuse: ask for agreement and a contribution
+high,via,Ian M. Krajbich,krajbich@ucla.edu,krajbich.1@osu.edu,California Institute of Technology,Michael Schulte-Mecklenbeck,"Dear Dr. Krajbich,",,Dirk Wulff,your work “Delayed reward information is underweighted in reinforcement learning with dispersed feedb” (2026) and “A dynamic computational model of gaze and choice in multi-attribute decisions” (2023),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Krajbich,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your work “Delayed reward information is underweighted in reinforcement learning with dispersed feedb” (2026) and “A dynamic computational model of gaze and choice in multi-attribute decisions” (2023). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Joseph G. Johnson (1 joint, knows Michael); via Ben Rhodri Newell (1 joint, knows Dirk); via Sebastian Gluth (1 joint, knows Dirk)",data not public: ask them to share and contribute the dataset
+high,via,Stephan Dickert,,,Max Planck Society,Michael Schulte-Mecklenbeck,"Dear Dr. Dickert,",,Dirk Wulff,your papers “Social Value Orientation and information search in social dilemmas: An eye-tracking analysis” (2013) and “Focusing on what you own: Biased information uptake due to ownership” (2012),"As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Dickert,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your papers “Social Value Orientation and information search in social dilemmas: An eye-tracking analysis” (2013) and “Focusing on what you own: Biased information uptake due to ownership” (2012). As far as we can tell, the trial-level data are not publicly available. Would you be willing to contribute them to Trace-101?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","no address; check the salutation (title, family name)","via Susann Fiedler (1 joint, knows Michael); via Cilia L. M. Witteman (1 joint, knows Michael); via Susann Fiedler (1 joint, knows Michael)",data not public: ask them to share and contribute the dataset
+high,via,Caroline Kjær Børsting,ckb@mgmt.au.dk,,,Michael Schulte-Mecklenbeck,"Dear Dr. Børsting,",,Dirk Wulff,your OSF project “Resource constraints lead to biased attention but decrease unethical behavior” (2023),"The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?",Michael Schulte-Mecklenbeck,Invitation: contribute your process-tracing data to Trace-101,"Dear Dr. Børsting,
+
+Dirk Wulff and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about your OSF project “Resource constraints lead to biased attention but decrease unethical behavior” (2023). The data are on OSF, but without a licence that allows reuse, so we cannot include them without you. Would you be willing to contribute them to Trace-101 yourself?
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+Michael Schulte-Mecklenbeck
+Trace-101 · https://michaelschulte.github.io/Trace-101/
+","check the salutation (title, family name)","via Jacob Lund Orquin (2 joint, knows Michael)",data on OSF without a licence that allows reuse: ask for agreement and a contribution

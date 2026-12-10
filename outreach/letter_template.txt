@@ -1,0 +1,21 @@
+Subject: Invitation: contribute your process-tracing data to Trace-101
+
+{salutation}
+
+{opening}{partner} and I are building Trace-101, an open database of process-tracing data from decision research: eye-tracking, mouse-tracking, Mouselab and other information boards, verbal protocols, physiological measures and response times. All datasets share one format, so they can be reused and compared across studies and methods, and used to develop and test models of decision processes, including large language models.
+
+I am writing about {work}. {request}
+
+What it involves:
+- You convert your data to the Trace-101 format. Our converter (in Python or R) builds the standard file from a few simple CSV tables; a worked example and prompts for converting with an LLM are included.
+- You publish the converted dataset as your own Zenodo record, with a DOI, and add it to the database on GitHub.
+- Everyone who adds a dataset is a co-author of the article describing the database.
+
+The step-by-step guide is here: https://michaelschulte.github.io/Trace-101/contribute.html
+Contributions close on 30 April 2027.
+
+If you are interested, simply reply to this email and we will send you a study ID. If you are unsure whether your data fit, or would like help with the conversion, we are happy to talk.
+
+Best wishes,
+{sender}
+Trace-101 · https://michaelschulte.github.io/Trace-101/
