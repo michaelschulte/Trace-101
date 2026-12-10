@@ -17,6 +17,8 @@ Contributions are accepted until 30 April 2027.
 - `tools/`: `check_study.py` checks a study folder or its Zenodo record and validates the converted data; it also runs on every pull request that adds a study. `crawl_zenodo.py` copies the Zenodo records of all studies into one folder and writes the `sample.json` files. `fetch_data.py` downloads raw data that may not be copied to Zenodo. `build_datasets.py` writes the dataset and trial counts on the start page from the `sample.json` files (run it after `crawl_zenodo.py`).
 - `site/`: the project website and the schema.
 
+The ZIP download of the repository contains only what contributors need: the converter, `tools/check_study.py`, the schema, the study template and the example studies (see `.gitattributes`).
+
 Contributed data are licensed under CC BY-NC-SA 4.0. Code is licensed under the MIT License.
 
 The project is led by Michael Schulte-Mecklenbeck (University of Bern; Max Planck Institute for Human Development) and Dirk U. Wulff (Vienna University of Economics and Business; Max Planck Institute for Human Development).

@@ -1,0 +1,17 @@
+# The ZIP download from GitHub contains only what contributors need to
+# prepare a dataset: the converter, the checker, the schema, the study
+# template and the example studies. Website, workflows and maintenance
+# tools stay in the repository but are left out of the ZIP.
+.gitattributes          export-ignore
+.gitignore              export-ignore
+.github                 export-ignore
+site/*.html             export-ignore
+site/*.css              export-ignore
+site/*.png              export-ignore
+site/*.svg              export-ignore
+site/images             export-ignore
+site/schema/*.svg       export-ignore
+studies/*/sample.json   export-ignore
+tools/build_datasets.py export-ignore
+tools/crawl_zenodo.py   export-ignore
+tools/fetch_data.py     export-ignore
