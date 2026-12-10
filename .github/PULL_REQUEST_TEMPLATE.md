@@ -7,7 +7,7 @@
 - [ ] This pull request adds one file, `studies/authorYEAR_keyword/README.md`. It follows the template, contains no TODO entries, and names the Zenodo DOI.
 - [ ] The Zenodo record is published and submitted to the [Trace-101 community](https://zenodo.org/communities/trace-101).
 - [ ] The record contains `README.md`, `original_data.zip`, `processed_data.zip`, the conversion script, and the reproduction test.
-- [ ] The description of the record follows the [guide](https://michaelschulte.github.io/OpenTrace/contribute.html#metadata): I am listed as creator, and the original article and dataset are listed as related works.
+- [ ] The description of the record follows the [guide](https://michaelschulte.github.io/Trace-101/contribute.html#metadata): I am listed as creator, and the original article and dataset are listed as related works.
 - [ ] The reproduction test passes: raw and converted data agree.
 - [ ] The README compares the results with the article, and deviations are explained.
 - [ ] Participant IDs are pseudonymised, and the data contain no identifying information.

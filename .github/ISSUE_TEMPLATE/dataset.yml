@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this form for your own data or for a dataset that is not on the [list of open datasets](https://michaelschulte.github.io/OpenTrace/datasets.html). To convert a dataset from the list, use the Claim link in its row.
+        Use this form for your own data or for a dataset that is not on the [list of open datasets](https://michaelschulte.github.io/Trace-101/datasets.html). To convert a dataset from the list, use the Claim link in its row.
   - type: input
     id: study
     attributes:

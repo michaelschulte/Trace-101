@@ -12,7 +12,7 @@ With the screening list: also rebuilds the table on site/datasets.html.
 import csv, html, json, pathlib, re, sys
 from urllib.parse import urlencode
 
-NEW_ISSUE = "https://github.com/michaelschulte/OpenTrace/issues/new?"
+NEW_ISSUE = "https://github.com/michaelschulte/Trace-101/issues/new?"
 
 METHODS = [("eye_tracking", "Eye-tracking"), ("mouse_tracking", "Mouse-tracking"),
            ("information_board", "Information boards"), ("verbal_protocol", "Verbal protocols"),
