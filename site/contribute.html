@@ -138,7 +138,7 @@
             <li>Install <a href="https://www.python.org/downloads/">Python 3.8 or later</a>. Check it in a terminal (Windows: PowerShell) with <code>python3 --version</code> (on Windows <code>python --version</code>).</li>
             <li>Copy <code>converter/csv_to_study.py</code> from the repository into your study folder.</li>
             <li>Open the worked example, <code>converter/example/</code>: fictional raw data in <code>original_data/</code>, the script <code>preprocess_data.py</code>, the tables it writes in <code>tables/</code>, and the result in <code>processed_data/study.json</code>. Run it once to see how it works:
-<pre><code>cd path/to/OpenTrace-main/converter/example
+<pre><code>cd path/to/Trace-101-main/converter/example
 python3 preprocess_data.py</code></pre></li>
             <li>Copy the example's <code>preprocess_data.py</code> into your folder and adapt it. It reads your raw files and writes these tables into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.
               <div class="table-scroll"><table>
@@ -175,7 +175,7 @@ python3 preprocess_data.py</code></pre>
             <li>Install <a href="https://cran.r-project.org/">R 4.0 or later</a> (and, if you like, RStudio). In R, run <code>install.packages("jsonlite")</code> once.</li>
             <li>Copy <code>converter/csv_to_study.R</code> from the repository into your study folder.</li>
             <li>Open the worked example, <code>converter/example/</code>, and run its <code>preprocess_data.R</code> once, in a terminal:
-<pre><code>cd path/to/OpenTrace-main/converter/example
+<pre><code>cd path/to/Trace-101-main/converter/example
 Rscript preprocess_data.R</code></pre>
               or in RStudio: set the working directory to the example folder (Session › Set Working Directory) and click Source.</li>
             <li>Copy the example's <code>preprocess_data.R</code> into your folder and adapt it. It reads your raw files and writes the tables listed under option A into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.</li>
@@ -351,15 +351,37 @@ leave the TODO in place and list these points at the end.</code></pre>
       <li id="step-check">
         <h3>Check the folder</h3>
         <p>The checking tool validates <code>study.json</code> against the schema, checks the rules of the standard that the schema cannot express, and puts the files for Zenodo into a folder <code>upload/</code>. It needs Python and the package <code>jsonschema</code>, also if you converted in R.</p>
-        <ol>
-          <li>Install the package once: <code>pip install jsonschema</code> (or <code>python3 -m pip install jsonschema</code>).</li>
-          <li>Run your conversion script and your reproduction test one last time, so that <code>processed_data/study.json</code> is current.</li>
-          <li>Run the tool from the unpacked repository:
-<pre><code>cd path/to/OpenTrace-main
-python3 tools/check_study.py path/to/smith2020_gambles --pack</code></pre></li>
-          <li>Read the output. <strong>Problems</strong> must be solved: correct your script, run it again, and repeat the check. <strong>Notes</strong> point to conventions of the standard that your file does not follow; follow them where you can, or explain in the README why not.</li>
-          <li>When there are no problems left, the folder <code>upload/</code> contains the files for the record: <code>README.md</code>, <code>original_data.zip</code>, <code>processed_data.zip</code>, your two scripts, the converter if you used it, and <code>permission.txt</code> if there is one.</li>
-        </ol>
+        <details open id="check-mac">
+          <summary>macOS (and Linux)</summary>
+          <ol>
+            <li>Open the Terminal (Applications › Utilities › Terminal).</li>
+            <li>Install the package once:
+<pre><code>python3 -m pip install jsonschema</code></pre></li>
+            <li>Run your conversion script and your reproduction test one last time, so that <code>processed_data/study.json</code> is current.</li>
+            <li>Go to the unpacked repository and run the tool on your study folder:
+<pre><code>cd ~/Downloads/Trace-101-main
+python3 tools/check_study.py ~/path/to/smith2020_gambles --pack</code></pre>
+              Replace the path with your study folder; you can drag the folder into the window to paste its path.</li>
+            <li>Read the output. <strong>Problems</strong> must be solved: correct your script, run it again, and repeat the check. <strong>Notes</strong> point to conventions of the standard that your file does not follow; follow them where you can, or explain in the README why not.</li>
+            <li>When there are no problems left, the folder <code>upload/</code> contains the files for the record: <code>README.md</code>, <code>original_data.zip</code>, <code>processed_data.zip</code>, your two scripts, the converter if you used it, and <code>permission.txt</code> if there is one.</li>
+          </ol>
+        </details>
+        <details id="check-windows">
+          <summary>Windows</summary>
+          <ol>
+            <li>Open PowerShell (Start menu › type “PowerShell”).</li>
+            <li>Install the package once:
+<pre><code>py -m pip install jsonschema</code></pre>
+              If <code>py</code> is not found, type <code>python</code> instead of <code>py</code> here and below.</li>
+            <li>Run your conversion script and your reproduction test one last time, so that <code>processed_data/study.json</code> is current.</li>
+            <li>Go to the unpacked repository and run the tool on your study folder:
+<pre><code>cd $HOME\Downloads\Trace-101-main
+py tools\check_study.py C:\path\to\smith2020_gambles --pack</code></pre>
+              Replace the path with your study folder; you can drag the folder into the window to paste its path.</li>
+            <li>Read the output. <strong>Problems</strong> must be solved: correct your script, run it again, and repeat the check. <strong>Notes</strong> point to conventions of the standard that your file does not follow; follow them where you can, or explain in the README why not.</li>
+            <li>When there are no problems left, the folder <code>upload/</code> contains the files for the record: <code>README.md</code>, <code>original_data.zip</code>, <code>processed_data.zip</code>, your two scripts, the converter if you used it, and <code>permission.txt</code> if there is one.</li>
+          </ol>
+        </details>
       </li>
 
       <li id="step-publish">
