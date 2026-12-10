@@ -253,3 +253,4 @@ details > :not(summary):first-of-type { margin-top: .75rem; }
   .site-header nav, .skip-link { display: none; }
   a { color: inherit; }
 }
+.os { display: block; margin-top: .6rem; font-size: var(--fs-small); font-weight: 700; color: var(--muted); }

@@ -135,11 +135,20 @@
             only Python, no extra packages.
           </p>
           <ol>
-            <li>Install <a href="https://www.python.org/downloads/">Python 3.8 or later</a>. Check it in a terminal (Windows: PowerShell) with <code>python3 --version</code> (on Windows <code>python --version</code>).</li>
+            <li>Install <a href="https://www.python.org/downloads/">Python 3.8 or later</a>. On Windows, tick “Add python.exe to PATH” in the installer. Check the installation:
+              <span class="os">macOS (Terminal):</span>
+<pre><code>python3 --version</code></pre>
+              <span class="os">Windows (PowerShell):</span>
+<pre><code>py --version</code></pre>
+              If <code>py</code> is not found on Windows, type <code>python</code> instead of <code>py</code> here and below.</li>
             <li>Copy <code>converter/csv_to_study.py</code> from the repository into your study folder.</li>
             <li>Open the worked example, <code>converter/example/</code>: fictional raw data in <code>original_data/</code>, the script <code>preprocess_data.py</code>, the tables it writes in <code>tables/</code>, and the result in <code>processed_data/study.json</code>. Run it once to see how it works:
-<pre><code>cd path/to/Trace-101-main/converter/example
-python3 preprocess_data.py</code></pre></li>
+              <span class="os">macOS (Terminal):</span>
+<pre><code>cd ~/Downloads/Trace-101-main/converter/example
+python3 preprocess_data.py</code></pre>
+              <span class="os">Windows (PowerShell):</span>
+<pre><code>cd $HOME\Downloads\Trace-101-main\converter\example
+py preprocess_data.py</code></pre></li>
             <li>Copy the example's <code>preprocess_data.py</code> into your folder and adapt it. It reads your raw files and writes these tables into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.
               <div class="table-scroll"><table>
                 <thead><tr><th>Table</th><th>One row per</th><th>Needed</th></tr></thead>
@@ -157,11 +166,15 @@ python3 preprocess_data.py</code></pre></li>
             <li>The last line of the script runs the converter:
 <pre><code>from csv_to_study import convert
 convert("tables", "processed_data/study.json")</code></pre></li>
-            <li>Run your script from your study folder:
-<pre><code>cd path/to/smith2020_gambles
+            <li>Run your script from your study folder (you can drag the folder into the window to paste its path):
+              <span class="os">macOS (Terminal):</span>
+<pre><code>cd ~/path/to/smith2020_gambles
 python3 preprocess_data.py</code></pre>
+              <span class="os">Windows (PowerShell):</span>
+<pre><code>cd C:\path\to\smith2020_gambles
+py preprocess_data.py</code></pre>
               If something is wrong, the converter stops and names the file, the line and the column, for example <code>events.csv line 12: area a.outcom is not an area of the trial's display</code>. Correct your script and run it again until it reports <code>wrote processed_data/study.json</code>.</li>
-            <li>Optional: with the package <code>jsonschema</code> (<code>pip install jsonschema</code>) and <code>site/schema/study.schema.json</code> copied next to the converter, it also validates the result. Step&nbsp;8 does this in any case.</li>
+            <li>Optional: with the package <code>jsonschema</code> (macOS: <code>python3 -m pip install jsonschema</code>, Windows: <code>py -m pip install jsonschema</code>) and <code>site/schema/study.schema.json</code> copied next to the converter, it also validates the result. Step&nbsp;8 does this in any case.</li>
           </ol>
         </details>
 
@@ -174,15 +187,19 @@ python3 preprocess_data.py</code></pre>
           <ol>
             <li>Install <a href="https://cran.r-project.org/">R 4.0 or later</a> (and, if you like, RStudio). In R, run <code>install.packages("jsonlite")</code> once.</li>
             <li>Copy <code>converter/csv_to_study.R</code> from the repository into your study folder.</li>
-            <li>Open the worked example, <code>converter/example/</code>, and run its <code>preprocess_data.R</code> once, in a terminal:
-<pre><code>cd path/to/Trace-101-main/converter/example
+            <li>Open the worked example, <code>converter/example/</code>, and run its <code>preprocess_data.R</code> once. The simplest way on both systems is RStudio: open the script, set the working directory to the example folder (Session › Set Working Directory › To Source File Location) and click Source. In a terminal:
+              <span class="os">macOS (Terminal):</span>
+<pre><code>cd ~/Downloads/Trace-101-main/converter/example
 Rscript preprocess_data.R</code></pre>
-              or in RStudio: set the working directory to the example folder (Session › Set Working Directory) and click Source.</li>
+              <span class="os">Windows (PowerShell):</span>
+<pre><code>cd $HOME\Downloads\Trace-101-main\converter\example
+&amp; "C:\Program Files\R\R-4.4.1\bin\Rscript.exe" preprocess_data.R</code></pre>
+              On Windows, <code>Rscript</code> is usually not on the PATH: use its full path as shown, with the version number of your R installation.</li>
             <li>Copy the example's <code>preprocess_data.R</code> into your folder and adapt it. It reads your raw files and writes the tables listed under option A into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.</li>
             <li>The last lines of the script run the converter:
 <pre><code>source("csv_to_study.R")
 csv_to_study("tables", "processed_data/study.json")</code></pre></li>
-            <li>Run your script from your study folder with <code>Rscript preprocess_data.R</code>, or Source it in RStudio with the study folder as working directory. If something is wrong, the converter stops and names the file, the line and the column. Correct and run again until it reports <code>wrote processed_data/study.json</code>.</li>
+            <li>Run your script: in RStudio, Source it with the study folder as working directory; in a terminal, go to the study folder and run it as in point&nbsp;3. If something is wrong, the converter stops and names the file, the line and the column. Correct and run again until it reports <code>wrote processed_data/study.json</code>.</li>
           </ol>
           <p class="note">Write the tables with <code>write.csv(..., row.names = FALSE, na = "")</code>, so that empty cells stay empty. Write the text <code>NA</code> only where a value is unknown.</p>
         </details>
@@ -327,7 +344,7 @@ leave the TODO in place and list these points at the end.</code></pre>
           <li><strong>Raw and converted data agree (required).</strong> Compute the same quantities once from the raw files and once from <code>study.json</code>: the number of participants and trials, the number of rows of process data, the distribution of responses, and at least one process measure (for example the total dwell time per area; with response times only, the mean response time per condition). Compute the raw side directly from the raw files, not with code from the conversion script. The test fails if any quantity differs.</li>
           <li><strong>Comparison with the article (reported).</strong> Compute one to three main results of the article from <code>study.json</code>, at least one of them a process result, and print them next to the published values. Descriptive values are enough. A difference does not prevent acceptance, but you explain it in the README. For an unpublished study this part is left out.</li>
         </ol>
-        <p>Run it: <code>python3 test_reproduction.py</code> or <code>Rscript test_reproduction.R</code>.</p>
+        <p>Run it from the study folder: <code>python3 test_reproduction.py</code> on macOS, <code>py test_reproduction.py</code> on Windows; for R, Source <code>test_reproduction.R</code> in RStudio or run it with <code>Rscript</code> as in step&nbsp;4.</p>
       </li>
 
       <li id="step-readme">
