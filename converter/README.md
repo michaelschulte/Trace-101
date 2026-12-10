@@ -26,7 +26,7 @@ samples, physiological signals), screens within a trial, structures (trees,
 networks), and codes of verbal protocols. For these, add them to the JSON
 in your own script after the converter has run, or write the whole
 conversion yourself or with an LLM (see the
-[contribution guide](https://michaelschulte.github.io/OpenTrace/contribute.html)).
+[contribution guide](https://michaelschulte.github.io/Trace-101/contribute.html)).
 
 ## General rules for all tables
 

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this form to announce your own data before you start converting. A maintainer replies with a short confirmation and the study ID. See the [contribution guide](https://michaelschulte.github.io/OpenTrace/contribute.html).
+        Use this form to announce your own data before you start converting. A maintainer replies with a short confirmation and the study ID. See the [contribution guide](https://michaelschulte.github.io/Trace-101/contribute.html).
   - type: input
     id: study
     attributes:

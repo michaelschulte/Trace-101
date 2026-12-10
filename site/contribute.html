@@ -20,7 +20,7 @@
         <a href="standard.html">Data standard</a>
         <a href="contribute.html" aria-current="page">Contribute</a>
         <a href="contributors.html">Contributors</a>
-        <a href="https://github.com/michaelschulte/OpenTrace">GitHub</a>
+        <a href="https://github.com/michaelschulte/Trace-101">GitHub</a>
       </nav>
     </div>
   </header>
@@ -42,7 +42,7 @@
       converted data, scripts) are published as one record on
       <a href="https://zenodo.org/">Zenodo</a>. A short description of the
       study, one README file, is added to the repository on
-      <a href="https://github.com/michaelschulte/OpenTrace">GitHub</a>.
+      <a href="https://github.com/michaelschulte/Trace-101">GitHub</a>.
       Everything can be done in the browser except running the scripts.
       Everyone who adds a dataset is a co-author of the database article
       (see the <a href="index.html#terms">terms</a>). Contributions are
@@ -88,8 +88,8 @@
       <li id="step-announce">
         <h3>Announce your dataset on GitHub</h3>
         <ol>
-          <li>Look at the <a href="https://github.com/michaelschulte/OpenTrace/issues">open issues</a> to make sure nobody is already working on the same data.</li>
-          <li>Open a <a href="https://github.com/michaelschulte/OpenTrace/issues/new?template=dataset.yml">new issue with the dataset form</a>. Name the study, the methods, where the raw data are, their licence and their size, and your name and affiliation as they should appear on the contributors page.</li>
+          <li>Look at the <a href="https://github.com/michaelschulte/Trace-101/issues">open issues</a> to make sure nobody is already working on the same data.</li>
+          <li>Open a <a href="https://github.com/michaelschulte/Trace-101/issues/new?template=dataset.yml">new issue with the dataset form</a>. Name the study, the methods, where the raw data are, their licence and their size, and your name and affiliation as they should appear on the contributors page.</li>
           <li>Propose a <strong>study ID</strong> of the form <code>authorYEAR_keyword</code>: the first author's family name, the year of the article, and one word for the task, all lower case, for example <code>smith2020_gambles</code>.</li>
           <li>Wait for a short reply from a maintainer. It confirms that the dataset fits and fixes the study ID. Then start.</li>
         </ol>
@@ -99,7 +99,7 @@
       <li id="step-folder">
         <h3>Set up the study folder on your computer</h3>
         <ol>
-          <li><a href="https://github.com/michaelschulte/OpenTrace/archive/refs/heads/main.zip">Download the Trace-101 repository</a> as a ZIP file and unpack it. It contains the converter, the template, the checking tool and the schema.</li>
+          <li><a href="https://github.com/michaelschulte/Trace-101/archive/refs/heads/main.zip">Download the Trace-101 repository</a> as a ZIP file and unpack it. It contains the converter, the template, the checking tool and the schema.</li>
           <li>Create a folder named after your study ID, and in it a folder <code>original_data</code>.</li>
           <li>Copy all data files of the study into <code>original_data/</code>, unaltered: the data, the codebook, and your analysis scripts if you share them. Leave out articles, figures, and large or copyrighted stimulus files.</li>
           <li>Copy <code>studies/_template/README.md</code> from the repository into your folder.</li>
@@ -149,7 +149,7 @@ python3 preprocess_data.py</code></pre>
               <span class="os">Windows (PowerShell):</span>
 <pre><code>cd $HOME\Downloads\Trace-101-main\converter\example
 py preprocess_data.py</code></pre></li>
-            <li>Copy the example's <code>preprocess_data.py</code> into your folder and adapt it. It reads your raw files and writes these tables into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.
+            <li>Copy the example's <code>preprocess_data.py</code> into your folder and adapt it. It reads your raw files and writes these tables into <code>tables/</code>; the <a href="https://github.com/michaelschulte/Trace-101/blob/main/converter/README.md">converter manual</a> lists every column.
               <div class="table-scroll"><table>
                 <thead><tr><th>Table</th><th>One row per</th><th>Needed</th></tr></thead>
                 <tbody>
@@ -195,7 +195,7 @@ Rscript preprocess_data.R</code></pre>
 <pre><code>cd $HOME\Downloads\Trace-101-main\converter\example
 &amp; "C:\Program Files\R\R-4.4.1\bin\Rscript.exe" preprocess_data.R</code></pre>
               On Windows, <code>Rscript</code> is usually not on the PATH: use its full path as shown, with the version number of your R installation.</li>
-            <li>Copy the example's <code>preprocess_data.R</code> into your folder and adapt it. It reads your raw files and writes the tables listed under option A into <code>tables/</code>; the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/README.md">converter manual</a> lists every column.</li>
+            <li>Copy the example's <code>preprocess_data.R</code> into your folder and adapt it. It reads your raw files and writes the tables listed under option A into <code>tables/</code>; the <a href="https://github.com/michaelschulte/Trace-101/blob/main/converter/README.md">converter manual</a> lists every column.</li>
             <li>The last lines of the script run the converter:
 <pre><code>source("csv_to_study.R")
 csv_to_study("tables", "processed_data/study.json")</code></pre></li>
@@ -326,7 +326,7 @@ to describe the raw files, and the test output for the Reproduction table.
 Keep the structure and the headings of the template. Do not invent facts:
 where you need information you do not have (licences, dates, who agreed),
 leave the TODO in place and list these points at the end.</code></pre>
-          <p class="note">The prompts are also in the repository: <a href="https://github.com/michaelschulte/OpenTrace/blob/main/converter/LLM_PROMPTS.md"><code>converter/LLM_PROMPTS.md</code></a>.</p>
+          <p class="note">The prompts are also in the repository: <a href="https://github.com/michaelschulte/Trace-101/blob/main/converter/LLM_PROMPTS.md"><code>converter/LLM_PROMPTS.md</code></a>.</p>
         </details>
 
         <p>Whichever option you choose:</p>
@@ -350,9 +350,9 @@ leave the TODO in place and list these points at the end.</code></pre>
       <li id="step-readme">
         <h3>Fill in the README</h3>
         <ol>
-          <li>Open <code>README.md</code> (from the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a>) and replace every <code>TODO</code>: the original study, the source and licences, what each raw file contains, how the raw variables map to Trace-101, what was not converted, the results of the reproduction test, and how to run the scripts.</li>
+          <li>Open <code>README.md</code> (from the <a href="https://github.com/michaelschulte/Trace-101/blob/main/studies/_template/README.md">template</a>) and replace every <code>TODO</code>: the original study, the source and licences, what each raw file contains, how the raw variables map to Trace-101, what was not converted, the results of the reproduction test, and how to run the scripts.</li>
           <li>Leave the Zenodo DOI open for now; you get it in step&nbsp;7.</li>
-          <li>Find a finished example in: <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/johnson2008_gambles/README.md"><code>studies/johnson2008_gambles/README.md</code></a>.</li>
+          <li>Find a finished example in: <a href="https://github.com/michaelschulte/Trace-101/blob/main/studies/johnson2008_gambles/README.md"><code>studies/johnson2008_gambles/README.md</code></a>.</li>
         </ol>
       </li>
 
@@ -427,7 +427,7 @@ py tools\check_study.py C:\path\to\smith2020_gambles --pack</code></pre>
       <li id="step-pr">
         <h3>Add the README to GitHub</h3>
         <ol>
-          <li>Open the <a href="https://github.com/michaelschulte/OpenTrace/new/main/studies">studies folder</a> on GitHub (you need to be logged in).</li>
+          <li>Open the <a href="https://github.com/michaelschulte/Trace-101/new/main/studies">studies folder</a> on GitHub (you need to be logged in).</li>
           <li>As the file name, enter your study ID followed by <code>/README.md</code>, for example <code>smith2020_gambles/README.md</code>.</li>
           <li>Paste the text of your README, the same as in the Zenodo record.</li>
           <li>Click <strong>Commit changes…</strong> and then <strong>Propose changes</strong>. GitHub opens a pull request.</li>
@@ -457,7 +457,7 @@ py tools\check_study.py C:\path\to\smith2020_gambles --pack</code></pre>
           <tr><th>File</th><th>Requirements</th></tr>
         </thead>
         <tbody>
-          <tr><td><code>README.md</code></td><td>Follows the <a href="https://github.com/michaelschulte/OpenTrace/blob/main/studies/_template/README.md">template</a> and names the DOI of the record.</td></tr>
+          <tr><td><code>README.md</code></td><td>Follows the <a href="https://github.com/michaelschulte/Trace-101/blob/main/studies/_template/README.md">template</a> and names the DOI of the record.</td></tr>
           <tr><td><code>original_data.zip</code></td><td>All data files of the source, unaltered except for removed identifying information, with the codebook and analysis scripts if shared.</td></tr>
           <tr><td><code>processed_data.zip</code></td><td><code>study.json</code>, valid against the <a href="schema/study.schema.json">schema</a> and following the <a href="standard.html#rules">conversion rules</a>. No data removed or aggregated; exclusions flagged; participant IDs pseudonymised.</td></tr>
           <tr><td><code>preprocess_data.py</code> or <code>.R</code></td><td>The conversion script. Reads only <code>original_data/</code>, writes <code>processed_data/study.json</code>, no manual steps, relative paths, commented decisions.</td></tr>
@@ -554,7 +554,7 @@ of all authors. This statement may be published with the data.
       <p>
         Data: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> ·
         Code: MIT License ·
-        <a href="https://github.com/michaelschulte/OpenTrace">Source on GitHub</a> ·
+        <a href="https://github.com/michaelschulte/Trace-101">Source on GitHub</a> ·
         © 2026 Michael Schulte-Mecklenbeck and Dirk U. Wulff
       </p>
     </div>
