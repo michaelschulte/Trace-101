@@ -1,6 +1,6 @@
 <!-- For a new study. For other changes, delete this text and describe the change. -->
 
-**Issue or claim**: #
+Closes #
 
 ## Checklist
 
